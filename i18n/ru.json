@@ -605,6 +605,9 @@
   "trending_tokens_trial_title": {
     "message": "Смотрите трендовые токены раньше"
   },
+  "trending_narratives_trial_title": {
+    "message": "Узнавайте о популярных нарративах раньше"
+  },
   "trending_trial_body": {
     "message": "Перейдите на Premium, чтобы раньше видеть тренды, экспортировать метки и получить более высокие лимиты."
   },
@@ -2975,6 +2978,18 @@
   "skipped_zero_sol_wallets": {
     "message": "Пропущено кошельков с 0 SOL: {count}"
   },
+  "robinhood_usdg_balance_loading": {
+    "message": "Загружается баланс USDG"
+  },
+  "robinhood_usdg_balance_unavailable": {
+    "message": "Баланс USDG недоступен"
+  },
+  "robinhood_usdg_side_unavailable_switch_eth": {
+    "message": "USDG недоступен для операции «{side}». Переключитесь на ETH."
+  },
+  "robinhood_usdg_unavailable_switch_eth": {
+    "message": "Расчёты в USDG недоступны для этого рынка. Переключитесь на ETH."
+  },
   "robinhood_eth_balance_not_enough_for_trade_and_gas": {
     "message": "Недостаточно ETH для покупки и газа. Пополните ETH или уменьшите сумму."
   },
@@ -3834,10 +3849,10 @@
     "message": "Метки рядом с именем в ленте X(Twitter)"
   },
   "twitter_follower_label": {
-    "message": "Метки подписчиков/подписок"
+    "message": "Метки в списках аккаунтов X"
   },
   "twitter_follower_label_tip": {
-    "message": "Метки рядом с именем в списках подписчиков и подписок"
+    "message": "Показывать метки Frontrun в списках подписчиков, подписок, лайков и репостов"
   },
   "twitter_username_history_inline": {
     "message": "История имён"
@@ -6865,6 +6880,27 @@
   },
   "chart_limit_order_context_menu_desc": {
     "message": "Показать «Frontrun Limit Buy/Sell» в меню графика"
+  },
+  "one_wallet_select": {
+    "message": "Один кошелёк"
+  },
+  "wallet_select_mode_single": {
+    "message": "Один"
+  },
+  "wallet_select_mode_multi": {
+    "message": "Неск."
+  },
+  "wallet_select_switch_to_single": {
+    "message": "Переключить на выбор одного кошелька"
+  },
+  "wallet_select_switch_to_multi": {
+    "message": "Переключить на выбор нескольких кошельков"
+  },
+  "one_wallet_select_choose": {
+    "message": "Выберите один кошелёк"
+  },
+  "one_wallet_select_bulk_hint": {
+    "message": "Отключите режим для группового выбора."
   },
   "single_group_select": {
     "message": "Одиночный выбор группы"
@@ -10304,5 +10340,101 @@
   },
   "account_deletion_manage": {
     "message": "Управлять"
+  },
+  "trending_now_tab_narratives": {
+    "message": "Нарративы"
+  },
+  "trending_narratives_link_profile": {
+    "message": "Профиль"
+  },
+  "trending_narratives_link_tweet": {
+    "message": "Твит"
+  },
+  "trending_narratives_link_community": {
+    "message": "Сообщество"
+  },
+  "trending_narratives_open_link": {
+    "message": "Открыть: {type}"
+  },
+  "trending_narratives_more": {
+    "message": "ещё"
+  },
+  "trending_narratives_vol": {
+    "message": "Объём"
+  },
+  "trending_narratives_tokens": {
+    "message": "Токенов"
+  },
+  "trending_narratives_devs": {
+    "message": "Девов"
+  },
+  "trending_narratives_info_label": {
+    "message": "О метриках"
+  },
+  "trending_narratives_paused": {
+    "message": "Пауза при наведении"
+  },
+  "trending_narratives_stats_hint": {
+    "message": "Объём — торги всех токенов со ссылкой на пост. Девы — кошельки, выпустившие их."
+  },
+  "trending_narratives_flag_short": {
+    "message": "{percent}% у одного кошелька"
+  },
+  "trending_narratives_og": {
+    "message": "OG"
+  },
+  "trending_narratives_top": {
+    "message": "ТОП"
+  },
+  "trending_narratives_og_hint": {
+    "message": "OG — первый токен с этой ссылкой."
+  },
+  "trending_narratives_top_hint": {
+    "message": "ТОП — наибольший объём торгов в этом нарративе."
+  },
+  "trending_narratives_token_aria": {
+    "message": "Открыть {token} в терминале"
+  },
+  "trending_narratives_copy_ca": {
+    "message": "Копировать адрес {token}"
+  },
+  "trending_narratives_author_card": {
+    "message": "Карточка @{handle}"
+  },
+  "trending_narratives_source_tweet": {
+    "message": "Исходный твит"
+  },
+  "trending_narratives_followers": {
+    "message": "подписчиков"
+  },
+  "trending_narratives_kol_followers": {
+    "message": "+{count} KOL-подписчиков"
+  },
+  "trending_narratives_views": {
+    "message": "просмотров"
+  },
+  "trending_narratives_likes": {
+    "message": "лайков"
+  },
+  "trending_narratives_unavailable_post": {
+    "message": "Пост недоступен"
+  },
+  "trending_narratives_empty": {
+    "message": "За последние {window} нет нарративов, которые стоит показать"
+  },
+  "trending_narratives_try_window": {
+    "message": "Смотреть {window}"
+  },
+  "trending_narratives_list_aria": {
+    "message": "Нарративы по объёму за {window}"
+  },
+  "trending_narratives_error": {
+    "message": "Не удалось загрузить нарративы. Повторите."
+  },
+  "trending_narratives_updating": {
+    "message": "Нарративы обновляются. Повторите через минуту."
+  },
+  "trending_narratives_unavailable": {
+    "message": "Нарративы временно недоступны. Откройте панель заново."
   }
 }

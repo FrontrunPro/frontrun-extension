@@ -581,6 +581,9 @@
   "trending_tokens_trial_title": {
     "message": "更早发现热门代币"
   },
+  "trending_narratives_trial_title": {
+    "message": "更早发现热门叙事"
+  },
   "trending_trial_body": {
     "message": "升级为高级会员，更早获取热门信号，并解锁标签导出和更高请求上限。"
   },
@@ -2957,6 +2960,18 @@
   "skipped_zero_sol_wallets": {
     "message": "已跳过 {count} 个 SOL 余额为 0 的钱包"
   },
+  "robinhood_usdg_balance_loading": {
+    "message": "USDG 余额加载中"
+  },
+  "robinhood_usdg_balance_unavailable": {
+    "message": "USDG 余额暂不可用"
+  },
+  "robinhood_usdg_side_unavailable_switch_eth": {
+    "message": "{side}暂不支持 USDG，请切回 ETH。"
+  },
+  "robinhood_usdg_unavailable_switch_eth": {
+    "message": "此市场暂不支持 USDG 结算，请切回 ETH。"
+  },
   "robinhood_eth_balance_not_enough_for_trade_and_gas": {
     "message": "ETH 余额不足，无法同时支付买入金额和 Gas。请充值 ETH 或减少买入金额。"
   },
@@ -3843,10 +3858,10 @@
     "message": "在首页动态中显示标签"
   },
   "twitter_follower_label": {
-    "message": "关注/粉丝列表标签"
+    "message": "X 账号列表标签"
   },
   "twitter_follower_label_tip": {
-    "message": "在关注和粉丝列表中用户名旁显示标签"
+    "message": "在粉丝、关注、点赞和转发列表的账号旁显示 Frontrun 标签"
   },
   "twitter_username_history_inline": {
     "message": "主页显示曾用名"
@@ -6856,6 +6871,27 @@
   },
   "chart_limit_order_context_menu_desc": {
     "message": "在图表右键菜单中显示 Frontrun 限价买入/卖出"
+  },
+  "one_wallet_select": {
+    "message": "钱包单选"
+  },
+  "wallet_select_mode_single": {
+    "message": "单选"
+  },
+  "wallet_select_mode_multi": {
+    "message": "多选"
+  },
+  "wallet_select_switch_to_single": {
+    "message": "切换到单钱包选择"
+  },
+  "wallet_select_switch_to_multi": {
+    "message": "切换到多钱包选择"
+  },
+  "one_wallet_select_choose": {
+    "message": "请选择一个钱包"
+  },
+  "one_wallet_select_bulk_hint": {
+    "message": "关闭单选后可使用批量选择。"
   },
   "single_group_select": {
     "message": "单选钱包组"
@@ -10298,5 +10334,101 @@
   },
   "account_deletion_manage": {
     "message": "管理"
+  },
+  "trending_now_tab_narratives": {
+    "message": "叙事"
+  },
+  "trending_narratives_link_profile": {
+    "message": "主页"
+  },
+  "trending_narratives_link_tweet": {
+    "message": "推文"
+  },
+  "trending_narratives_link_community": {
+    "message": "社区"
+  },
+  "trending_narratives_open_link": {
+    "message": "在 X 打开{type}"
+  },
+  "trending_narratives_more": {
+    "message": "展开"
+  },
+  "trending_narratives_vol": {
+    "message": "交易额"
+  },
+  "trending_narratives_tokens": {
+    "message": "代币"
+  },
+  "trending_narratives_devs": {
+    "message": "开发者"
+  },
+  "trending_narratives_info_label": {
+    "message": "指标说明"
+  },
+  "trending_narratives_paused": {
+    "message": "悬停时暂停刷新"
+  },
+  "trending_narratives_stats_hint": {
+    "message": "交易额：所有引用该帖子的代币的总交易额。开发者：发行这些代币的钱包数。"
+  },
+  "trending_narratives_flag_short": {
+    "message": "{percent}% 来自同一钱包"
+  },
+  "trending_narratives_og": {
+    "message": "OG"
+  },
+  "trending_narratives_top": {
+    "message": "TOP"
+  },
+  "trending_narratives_og_hint": {
+    "message": "OG：最早使用该链接发行的代币。"
+  },
+  "trending_narratives_top_hint": {
+    "message": "TOP：该叙事中成交额最高的代币。"
+  },
+  "trending_narratives_token_aria": {
+    "message": "在交易终端打开 {token}"
+  },
+  "trending_narratives_copy_ca": {
+    "message": "复制 {token} 合约地址"
+  },
+  "trending_narratives_author_card": {
+    "message": "@{handle} 的资料卡"
+  },
+  "trending_narratives_source_tweet": {
+    "message": "来源推文"
+  },
+  "trending_narratives_followers": {
+    "message": "粉丝"
+  },
+  "trending_narratives_kol_followers": {
+    "message": "+{count} 位 KOL 关注"
+  },
+  "trending_narratives_views": {
+    "message": "浏览"
+  },
+  "trending_narratives_likes": {
+    "message": "点赞"
+  },
+  "trending_narratives_unavailable_post": {
+    "message": "帖子不可用"
+  },
+  "trending_narratives_empty": {
+    "message": "最近 {window} 内没有值得展示的叙事"
+  },
+  "trending_narratives_try_window": {
+    "message": "试试 {window}"
+  },
+  "trending_narratives_list_aria": {
+    "message": "最近 {window} 按交易额排序的叙事"
+  },
+  "trending_narratives_error": {
+    "message": "叙事加载失败，请重试。"
+  },
+  "trending_narratives_updating": {
+    "message": "叙事正在更新，请稍后重试。"
+  },
+  "trending_narratives_unavailable": {
+    "message": "叙事暂不可用，请重新打开面板重试。"
   }
 }
