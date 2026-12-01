@@ -17,9 +17,6 @@
   "wallet_platform_profile": {
     "message": "{platform} 主页"
   },
-  "padre_cta_market_required": {
-    "message": "请在 Padre 选择市价买入或卖出，再使用 Frontrun 交易"
-  },
   "x_social_profile_open": { "message": "打开 {platform} 主页：{label}" },
   "x_social_profile_view": { "message": "查看 {platform} 主页：{label}" },
   "x_social_profiles_setting_title": { "message": "Pump/Fomo 账号" },

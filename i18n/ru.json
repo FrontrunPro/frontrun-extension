@@ -17,9 +17,6 @@
   "wallet_platform_profile": {
     "message": "Профиль {platform}"
   },
-  "padre_cta_market_required": {
-    "message": "Выберите покупку/продажу по рынку в Padre"
-  },
   "x_social_profile_open": { "message": "Открыть профиль {platform}: {label}" },
   "x_social_profile_view": { "message": "Посмотреть профиль {platform}: {label}" },
   "x_social_profiles_setting_title": { "message": "Аккаунты Pump/Fomo" },
