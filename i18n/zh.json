@@ -4460,8 +4460,8 @@
   "limit": {
     "message": "限价"
   },
-  "robinhood_limit_buy_amount": {
-    "message": "买入金额（ETH）"
+  "robinhood_limit_buy_amount_with_symbol": {
+    "message": "买入金额（{symbol}）"
   },
   "robinhood_limit_update_target": {
     "message": "更新目标价格"
@@ -5841,7 +5841,34 @@
     "message": "全部钱包"
   },
   "keep_wsol_open_scope_specific": {
-    "message": "指定钱包"
+    "message": "指定钱包或钱包组"
+  },
+  "keep_wsol_open_load_failed": {
+    "message": "钱包和分组加载失败，点击重试。"
+  },
+  "keep_wsol_open_groups_load_failed": {
+    "message": "钱包组加载失败，仍可选择单个钱包。点击重试。"
+  },
+  "keep_wsol_open_group_rule": {
+    "message": "包含未来加入的钱包"
+  },
+  "keep_wsol_open_none_selected": {
+    "message": "当前未包含任何钱包。请在下方选择钱包或钱包组，或切换到全部钱包。"
+  },
+  "keep_wsol_open_selected_count": {
+    "message": "当前应用于 {count} 个钱包"
+  },
+  "keep_wsol_open_all_hint": {
+    "message": "包含当前及未来添加的钱包。如需缩小范围，请切换到指定钱包或钱包组。"
+  },
+  "keep_wsol_open_groups_hint": {
+    "message": "选中钱包组后，组内当前及后续加入的 Solana 钱包都会生效。展开分组可单独选择钱包。"
+  },
+  "keep_wsol_open_ungrouped": {
+    "message": "未分组钱包"
+  },
+  "keep_wsol_open_inherited": {
+    "message": "已随钱包组启用"
   },
   "keep_wsol_open_no_solana_wallets": {
     "message": "没有可用的 Solana 钱包。"
@@ -10332,6 +10359,9 @@
   "account_deletion_manage": {
     "message": "管理"
   },
+  "robinhood_usdg_conditional_order_gas_warning": {
+    "message": "已选钱包中有钱包没有 ETH 支付 Gas。USDG 订单会正常创建，但充入 ETH 前无法执行。"
+  },
   "trending_now_tab_narratives": {
     "message": "叙事"
   },
@@ -10371,6 +10401,9 @@
   "trending_narratives_flag_short": {
     "message": "{percent}% 来自同一钱包"
   },
+  "trending_narratives_flap_fdv": {
+    "message": "Flap 曲线估算 FDV（价格 × 总供应量）。"
+  },
   "trending_narratives_og": {
     "message": "OG"
   },
@@ -10381,10 +10414,34 @@
     "message": "OG：第一个使用该链接部署的代币。"
   },
   "trending_narratives_top_hint": {
-    "message": "TOP：使用该链接的代币中成交额最高的一枚。"
+    "message": "TOP 是符合筛选条件的榜单候选中成交额最高的代币。"
+  },
+  "trending_narratives_filters": {
+    "message": "叙事筛选"
+  },
+  "trending_narratives_apply_filters": {
+    "message": "应用筛选"
+  },
+  "trending_narratives_clear_filters": {
+    "message": "清除筛选"
+  },
+  "trending_narratives_filter_invalid": {
+    "message": "请填写整数美元金额，且最低值不得高于最高值。"
+  },
+  "trending_narratives_market_cap_scope": {
+    "message": "筛选覆盖最多 20 条叙事，每条最多 10 个候选代币。"
+  },
+  "trending_narratives_market_cap_empty": {
+    "message": "榜单候选中，没有已知市值符合筛选条件的代币。"
+  },
+  "trending_narratives_token_volume": {
+    "message": "代币成交量"
+  },
+  "trending_narratives_token_filters_empty": {
+    "message": "榜单中没有符合筛选条件的候选代币。"
   },
   "trending_narratives_chain_top_hint": {
-    "message": "TOP：所选链上使用该链接的入榜代币中成交额最高的一枚。叙事排名和统计汇总所有链。"
+    "message": "TOP 是所选链上符合筛选条件的入榜代币中成交额最高的一枚。叙事排名和统计汇总所有链。"
   },
   "trending_narratives_token_aria": {
     "message": "在交易终端打开 {chain} 上的 {token}"

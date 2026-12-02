@@ -4466,8 +4466,8 @@
   "limit": {
     "message": "Лимит"
   },
-  "robinhood_limit_buy_amount": {
-    "message": "Сумма покупки (ETH)"
+  "robinhood_limit_buy_amount_with_symbol": {
+    "message": "Сумма покупки ({symbol})"
   },
   "robinhood_limit_update_target": {
     "message": "Обновить целевую цену"
@@ -5847,7 +5847,34 @@
     "message": "Всем кошелькам"
   },
   "keep_wsol_open_scope_specific": {
-    "message": "Выбранным кошелькам"
+    "message": "Кошельки или группы"
+  },
+  "keep_wsol_open_load_failed": {
+    "message": "Не удалось загрузить кошельки и группы. Нажмите для повтора."
+  },
+  "keep_wsol_open_groups_load_failed": {
+    "message": "Не удалось загрузить группы. Вы по-прежнему можете выбирать отдельные кошельки. Нажмите для повтора."
+  },
+  "keep_wsol_open_group_rule": {
+    "message": "Включая будущие кошельки"
+  },
+  "keep_wsol_open_none_selected": {
+    "message": "Сейчас ни один кошелёк не включён. Выберите кошелёк или группу ниже либо переключитесь на все кошельки."
+  },
+  "keep_wsol_open_selected_count": {
+    "message": "Кошельков в текущей области: {count}"
+  },
+  "keep_wsol_open_all_hint": {
+    "message": "Включает текущие и будущие кошельки. Чтобы сузить область, выберите конкретные кошельки или группы."
+  },
+  "keep_wsol_open_groups_hint": {
+    "message": "Выбор группы включает текущие и будущие Solana-кошельки. Раскройте группу для выбора отдельных кошельков."
+  },
+  "keep_wsol_open_ungrouped": {
+    "message": "Без группы"
+  },
+  "keep_wsol_open_inherited": {
+    "message": "Включён через группу"
   },
   "keep_wsol_open_no_solana_wallets": {
     "message": "Нет активных Solana-кошельков."
@@ -10338,6 +10365,9 @@
   "account_deletion_manage": {
     "message": "Управлять"
   },
+  "robinhood_usdg_conditional_order_gas_warning": {
+    "message": "В одном из выбранных кошельков нет ETH для газа. Ордер USDG будет создан, но не сможет исполниться до пополнения ETH."
+  },
   "trending_now_tab_narratives": {
     "message": "Нарративы"
   },
@@ -10377,6 +10407,9 @@
   "trending_narratives_flag_short": {
     "message": "{percent}% у одного кошелька"
   },
+  "trending_narratives_flap_fdv": {
+    "message": "Расчётная FDV по кривой Flap (цена × общий объём выпуска)."
+  },
   "trending_narratives_og": {
     "message": "OG"
   },
@@ -10387,10 +10420,34 @@
     "message": "OG — первый токен, запущенный с этой ссылкой."
   },
   "trending_narratives_top_hint": {
-    "message": "ТОП — наибольший объём торгов среди токенов с этой ссылкой."
+    "message": "ТОП — токен из рейтинга с наибольшим объёмом среди прошедших фильтр."
+  },
+  "trending_narratives_filters": {
+    "message": "Фильтры нарративов"
+  },
+  "trending_narratives_apply_filters": {
+    "message": "Применить фильтры"
+  },
+  "trending_narratives_clear_filters": {
+    "message": "Сбросить фильтры"
+  },
+  "trending_narratives_filter_invalid": {
+    "message": "Введите целые суммы в долларах. Минимум не должен превышать максимум."
+  },
+  "trending_narratives_market_cap_scope": {
+    "message": "Фильтры охватывают до 20 нарративов и до 10 токенов в каждом."
+  },
+  "trending_narratives_market_cap_empty": {
+    "message": "В рейтинге нет токенов с известной капитализацией, подходящей под фильтр."
+  },
+  "trending_narratives_token_volume": {
+    "message": "Объём торгов токена"
+  },
+  "trending_narratives_token_filters_empty": {
+    "message": "В рейтинге нет токенов, подходящих под фильтры."
   },
   "trending_narratives_chain_top_hint": {
-    "message": "ТОП — наибольший объём торгов среди токенов с этой ссылкой в рейтинге выбранной сети. Места и итоговые показатели учитывают все сети."
+    "message": "ТОП — токен выбранной сети с наибольшим объёмом торгов среди прошедших фильтры. Места и итоги учитывают все сети."
   },
   "trending_narratives_token_aria": {
     "message": "Открыть {token} в сети {chain} в терминале"
