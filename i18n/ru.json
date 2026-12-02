@@ -10111,7 +10111,7 @@
     "message": "Скрыть возраст домена?"
   },
   "website_domain_age_hide_confirmation_body": {
-    "message": "Возраст домена сайта будет скрыт на страницах токенов GMGN, Axiom, Photon, Pump.fun, BasedBot, Padre и DeBot и в профилях X. Чтобы включить его снова, откройте «{settingsPath}»."
+    "message": "Возраст домена сайта будет скрыт в GMGN Trenches, на страницах токенов GMGN, Axiom, Photon, Pump.fun, BasedBot, Padre и DeBot и в профилях X. Чтобы включить его снова, откройте «{settingsPath}»."
   },
   "website_domain_age_hide_confirm": {
     "message": "Скрыть возраст домена"
@@ -10120,7 +10120,7 @@
     "message": "Возраст домена сайта"
   },
   "website_domain_age_setting_description": {
-    "message": "Показывать возраст домена рядом со значком сайта на страницах токенов GMGN, Axiom, Photon, Pump.fun, BasedBot, Padre и DeBot и при наведении на ссылки в профилях X. Включите, чтобы восстановить отображение после скрытия."
+    "message": "Показывать возраст домена рядом со значком сайта в GMGN Trenches и на страницах токенов GMGN, Axiom, Photon, Pump.fun, BasedBot, Padre и DeBot, а также при наведении на ссылки в профилях X. Включите, чтобы восстановить отображение после скрытия."
   },
   "website_domain_age_hover_title": {
     "message": "Возраст домена"
@@ -10384,13 +10384,16 @@
     "message": "ТОП"
   },
   "trending_narratives_og_hint": {
-    "message": "OG — первый токен с этой ссылкой."
+    "message": "OG — первый токен, запущенный с этой ссылкой."
   },
   "trending_narratives_top_hint": {
-    "message": "ТОП — наибольший объём торгов в этом нарративе."
+    "message": "ТОП — наибольший объём торгов среди токенов с этой ссылкой."
+  },
+  "trending_narratives_chain_top_hint": {
+    "message": "ТОП — наибольший объём торгов среди токенов с этой ссылкой в рейтинге выбранной сети. Места и итоговые показатели учитывают все сети."
   },
   "trending_narratives_token_aria": {
-    "message": "Открыть {token} в терминале"
+    "message": "Открыть {token} в сети {chain} в терминале"
   },
   "trending_narratives_copy_ca": {
     "message": "Копировать адрес {token}"
@@ -10418,6 +10421,9 @@
   },
   "trending_narratives_empty": {
     "message": "За последние {window} нет нарративов, которые стоит показать"
+  },
+  "trending_narratives_chain_empty": {
+    "message": "За последние {window} в рейтинге нет токенов этой сети"
   },
   "trending_narratives_try_window": {
     "message": "Смотреть {window}"
