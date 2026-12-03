@@ -18,12 +18,22 @@
     "message": "Профиль {platform}"
   },
   "x_social_profile_open": { "message": "Открыть профиль {platform}: {label}" },
+  "x_fomo_profile_navigation_sign_in": {
+    "message": "Войдите в Fomo, затем снова откройте ссылку на профиль."
+  },
+  "x_fomo_profile_navigation_unavailable": {
+    "message": "Не удалось проверить актуальное имя пользователя Fomo. Попробуйте открыть ссылку снова."
+  },
   "x_social_profile_view": { "message": "Посмотреть профиль {platform}: {label}" },
   "x_social_profiles_setting_title": { "message": "Аккаунты Pump/Fomo" },
-  "x_social_profiles_setting_description": { "message": "Показывать ссылки на связанные аккаунты Pump и Fomo в профилях X в этом браузере." },
+  "x_social_profiles_setting_description": {
+    "message": "Показывать ссылки на связанные аккаунты Pump и Fomo в профилях X в этом браузере."
+  },
   "x_social_profiles_hide": { "message": "Скрыть аккаунты Pump/Fomo" },
   "x_social_profiles_hide_title": { "message": "Скрыть аккаунты Pump/Fomo?" },
-  "x_social_profiles_hide_body": { "message": "Ссылки будут скрыты во всех профилях X в этом браузере. Включить их снова можно в разделе {settingsPath}." },
+  "x_social_profiles_hide_body": {
+    "message": "Ссылки будут скрыты во всех профилях X в этом браузере. Включить их снова можно в разделе {settingsPath}."
+  },
   "x_social_profiles_choose": { "message": "Профили {platform}" },
   "x_social_profiles_limit": { "message": "До 10 подтверждённых профилей" },
   "x_registration_short": {
@@ -9498,6 +9508,15 @@
   "switch_to": {
     "message": "Переключить на"
   },
+  "positions_chain_switch": {
+    "message": "Позиции какой сети показать"
+  },
+  "positions_load_failed": {
+    "message": "Не удалось загрузить позиции"
+  },
+  "positions_switch_chain_to_trade": {
+    "message": "Перейдите в {chain} для торговли"
+  },
   "wallets_settings": {
     "message": "Настройки кошелька"
   },
@@ -10496,5 +10515,14 @@
   },
   "trending_narratives_unavailable": {
     "message": "Нарративы временно недоступны. Откройте панель заново."
+  },
+  "bsc_fourmeme_conversion_uncertain": {
+    "message": "Конвертация в USDC не подтверждена. Проверьте кошелёк."
+  },
+  "bsc_fourmeme_conversion_failed": {
+    "message": "Конвертация в USDC не удалась. Выручка от продажи осталась в BNB."
+  },
+  "bsc_fourmeme_usdc_autotrade_unsupported": {
+    "message": "На внутреннем рынке Four.meme в режиме USDC автоматические тейк-профит и стоп-лосс недоступны."
   }
 }
