@@ -24,7 +24,9 @@
   "x_fomo_profile_navigation_unavailable": {
     "message": "Не удалось проверить актуальное имя пользователя Fomo. Попробуйте открыть ссылку снова."
   },
-  "x_social_profile_view": { "message": "Посмотреть профиль {platform}: {label}" },
+  "x_social_profile_view": {
+    "message": "Посмотреть профиль {platform}: {label}"
+  },
   "x_social_profiles_setting_title": { "message": "Аккаунты Pump/Fomo" },
   "x_social_profiles_setting_description": {
     "message": "Показывать ссылки на связанные аккаунты Pump и Fomo в профилях X в этом браузере."
@@ -193,7 +195,7 @@
     "message": "Не удалось загрузить или сохранить фильтры. Изменения действуют только в этой вкладке."
   },
   "trending_tokens_age": {
-    "message": "Age"
+    "message": "Возраст"
   },
   "trending_tokens_viewer_zero_baseline_label": {
     "message": "{count} уникальных зрителей Frontrun; нет истории, изменение от нуля: {change}"
@@ -215,6 +217,12 @@
   },
   "trending_tokens_title": {
     "message": "Популярные токены"
+  },
+  "trending_tokens_column_call": {
+    "message": "Топ-твит"
+  },
+  "trending_tokens_tab_short": {
+    "message": "Тренды"
   },
   "trending_tokens_tabs": {
     "message": "Категории рейтинга"
@@ -263,6 +271,9 @@
   },
   "trending_tokens_stale": {
     "message": "Обновление задерживается"
+  },
+  "fomo_tracker_trending_stale": {
+    "message": "Задержка"
   },
   "trending_tokens_accumulating": {
     "message": "Данные накапливаются"
@@ -457,10 +468,10 @@
     "message": "Сеть быстрой покупки: {chain}. Сменить сеть"
   },
   "fomo_tracker_quick_buy_amount_bnb": {
-    "message": "Сумма быстрой покупки FOMO Tracker в BNB"
+    "message": "Сумма быстрой покупки Tracker в BNB"
   },
   "fomo_tracker_quick_buy_amount_eth": {
-    "message": "Сумма быстрой покупки FOMO Tracker в ETH"
+    "message": "Сумма быстрой покупки Tracker в ETH"
   },
   "fomo_tracker_quick_buy_bnb": {
     "message": "Купить {token} за {amount} BNB"
@@ -1180,13 +1191,13 @@
     "message": "Закрыть"
   },
   "fomo_tracker_hide": {
-    "message": "Скрыть плавающую кнопку FOMO Tracker"
+    "message": "Скрыть плавающую кнопку Tracker"
   },
   "fomo_tracker_hide_confirmation_title": {
-    "message": "Скрыть FOMO Tracker на торговых сайтах?"
+    "message": "Скрыть Tracker на торговых сайтах?"
   },
   "fomo_tracker_hide_confirmation_body": {
-    "message": "Включить снова можно на странице FOMO Tracker."
+    "message": "Его можно снова включить в настройках расширения на сайте Frontrun."
   },
   "fomo_tracker_hide_confirmation_cancel": {
     "message": "Отмена"
@@ -9296,16 +9307,16 @@
     "message": "Воспроизвести"
   },
   "fomo_tracker_title": {
-    "message": "FOMO Tracker"
+    "message": "Трекер"
   },
   "fomo_tracker_brand_name": {
-    "message": "FOMO"
+    "message": "Tracker"
   },
   "fomo_tracker_short_title": {
     "message": "TRACKER"
   },
   "fomo_tracker_live_activity": {
-    "message": "Активность FOMO Tracker"
+    "message": "Активность Tracker"
   },
   "fomo_tracker_live_label": {
     "message": "LIVE"
@@ -9317,7 +9328,7 @@
     "message": "ОФЛАЙН"
   },
   "fomo_tracker_feed": {
-    "message": "Лента FOMO Tracker"
+    "message": "Лента Tracker"
   },
   "fomo_tracker_column_time": {
     "message": "Время"
@@ -9353,28 +9364,28 @@
     "message": "Моя лента"
   },
   "fomo_tracker_open_full": {
-    "message": "Открыть полный FOMO Tracker"
+    "message": "Открыть Tracker на Frontrun"
   },
   "fomo_tracker_user_fallback": {
     "message": "Пользователь FOMO"
   },
   "fomo_tracker_open_move": {
-    "message": "Открыть FOMO Tracker. Нажмите и перетащите, чтобы переместить."
+    "message": "Открыть Tracker. Нажмите и перетащите, чтобы переместить."
   },
   "fomo_tracker_move": {
-    "message": "Переместить FOMO Tracker"
+    "message": "Переместить Tracker"
   },
   "fomo_tracker_collapse": {
-    "message": "Свернуть FOMO Tracker"
+    "message": "Свернуть Tracker"
   },
   "fomo_tracker_resize": {
-    "message": "Изменить размер FOMO Tracker"
+    "message": "Изменить размер Tracker"
   },
   "fomo_tracker_quick_buy_toggle": {
     "message": "Включить или выключить быструю покупку FOMO Tracker"
   },
   "fomo_tracker_quick_buy_amount": {
-    "message": "Сумма быстрой покупки FOMO Tracker в SOL"
+    "message": "Сумма быстрой покупки Tracker в SOL"
   },
   "fomo_tracker_quick_buy_setup_title": {
     "message": "Покупайте прямо из списка"
@@ -9527,7 +9538,7 @@
     "message": "Переключить на"
   },
   "positions_chain_switch": {
-    "message": "Позиции какой сети показать"
+    "message": "Сеть просмотра"
   },
   "positions_load_failed": {
     "message": "Не удалось загрузить позиции"
@@ -10234,6 +10245,12 @@
   "account_deletion_status_blocked": {
     "message": "Нужно действие"
   },
+  "account_deletion_public_label_deferred": {
+    "message": "Проверка после подтверждения"
+  },
+  "account_deletion_public_label_deferred_help": {
+    "message": "После подтверждения мы проверим вашу историю платежей. Если есть незавершённый платёж или проверку не удастся завершить, мы восстановим ваш аккаунт."
+  },
   "account_deletion_status_unknown": {
     "message": "Не удалось проверить"
   },
@@ -10251,6 +10268,12 @@
   },
   "account_deletion_category_api_credits": {
     "message": "Автопополнение API"
+  },
+  "account_deletion_category_public_label": {
+    "message": "Публичная метка"
+  },
+  "account_deletion_reason_public_label_pending": {
+    "message": "Дождитесь проверки заявки или возврата перед удалением аккаунта."
   },
   "account_deletion_category_rewards": {
     "message": "Ожидающие выплаты"
@@ -10396,6 +10419,15 @@
   "account_deletion_consequence": {
     "message": "Остаток Premium и API-кредитов не возвращается. История сделок сохраняется для сверки; всё остальное удаляется."
   },
+  "account_deletion_recovery_check": {
+    "message": "Проверить статус удаления"
+  },
+  "account_deletion_recovery_unavailable": {
+    "message": "Если вы можете снова войти, аккаунт доступен. Перед возобновлением автоматизации создайте заново ключи API, отозванные при удалении."
+  },
+  "account_deletion_support_user_id": {
+    "message": "ID пользователя для службы поддержки"
+  },
   "account_deletion_contact_support": {
     "message": "Поддержка"
   },
@@ -10424,7 +10456,7 @@
     "message": "ещё"
   },
   "trending_narratives_vol": {
-    "message": "Объём"
+    "message": "Общий объём"
   },
   "trending_narratives_tokens": {
     "message": "Токенов"
@@ -10439,7 +10471,7 @@
     "message": "Пауза при наведении"
   },
   "trending_narratives_stats_hint": {
-    "message": "Объём — торги всех токенов со ссылкой на пост. Девы — кошельки, выпустившие их."
+    "message": "Общий объём учитывает торги всех токенов со ссылкой на пост. Девы — кошельки, выпустившие эти токены."
   },
   "trending_narratives_flag_short": {
     "message": "{percent}% у одного кошелька"
@@ -10462,6 +10494,18 @@
   "trending_narratives_filters": {
     "message": "Фильтры нарративов"
   },
+  "trending_narratives_sort_by": {
+    "message": "Сортировать по"
+  },
+  "trending_narratives_sort_total_volume": {
+    "message": "Общий объём торгов"
+  },
+  "trending_narratives_sort_token_volume": {
+    "message": "Максимальный объём токена"
+  },
+  "trending_narratives_sort_token_market_cap": {
+    "message": "Максимальная капитализация токена"
+  },
   "trending_narratives_apply_filters": {
     "message": "Применить фильтры"
   },
@@ -10472,10 +10516,13 @@
     "message": "Введите целые суммы в долларах. Минимум не должен превышать максимум."
   },
   "trending_narratives_market_cap_scope": {
-    "message": "Фильтры охватывают до 20 нарративов и до 10 токенов в каждом."
+    "message": "Фильтры и сортировка по токенам охватывают до 20 нарративов и до 10 токенов в каждом."
   },
   "trending_narratives_market_cap_empty": {
     "message": "В рейтинге нет токенов с известной капитализацией, подходящей под фильтр."
+  },
+  "trending_narratives_volume_short": {
+    "message": "Объём"
   },
   "trending_narratives_token_volume": {
     "message": "Объём торгов токена"
@@ -10483,8 +10530,11 @@
   "trending_narratives_token_filters_empty": {
     "message": "В рейтинге нет токенов, подходящих под фильтры."
   },
+  "trending_narratives_age_filters_empty": {
+    "message": "В рейтинге нет токенов с известным возрастом, подходящих под фильтры."
+  },
   "trending_narratives_chain_top_hint": {
-    "message": "ТОП — токен выбранной сети с наибольшим объёмом торгов среди прошедших фильтры. Места и итоги учитывают все сети."
+    "message": "ТОП — токен выбранной сети с наибольшим объёмом торгов среди прошедших фильтры. Общий объём нарратива учитывает все сети."
   },
   "trending_narratives_token_aria": {
     "message": "Открыть {token} в сети {chain} в терминале"

@@ -193,7 +193,7 @@
     "message": "无法读取或保存筛选条件，当前修改仅在本页生效。"
   },
   "trending_tokens_age": {
-    "message": "Age"
+    "message": "币龄"
   },
   "trending_tokens_viewer_zero_baseline_label": {
     "message": "{count} 位独立 Frontrun 浏览用户；无历史记录，按零基准显示变化：{change}"
@@ -215,6 +215,12 @@
   },
   "trending_tokens_title": {
     "message": "热门代币"
+  },
+  "trending_tokens_column_call": {
+    "message": "热门推文"
+  },
+  "trending_tokens_tab_short": {
+    "message": "热门"
   },
   "trending_tokens_tabs": {
     "message": "热门榜单分类"
@@ -263,6 +269,9 @@
   },
   "trending_tokens_stale": {
     "message": "更新延迟"
+  },
+  "fomo_tracker_trending_stale": {
+    "message": "延迟"
   },
   "trending_tokens_accumulating": {
     "message": "数据积累中"
@@ -457,10 +466,10 @@
     "message": "快捷买入链：{chain}。切换链"
   },
   "fomo_tracker_quick_buy_amount_bnb": {
-    "message": "FOMO Tracker 快捷买入金额（BNB）"
+    "message": "Tracker 快捷买入金额（BNB）"
   },
   "fomo_tracker_quick_buy_amount_eth": {
-    "message": "FOMO Tracker 快捷买入金额（ETH）"
+    "message": "Tracker 快捷买入金额（ETH）"
   },
   "fomo_tracker_quick_buy_bnb": {
     "message": "使用 {amount} BNB 快捷买入 {token}"
@@ -1153,13 +1162,13 @@
     "message": "关闭"
   },
   "fomo_tracker_hide": {
-    "message": "隐藏 FOMO Tracker 悬浮球"
+    "message": "隐藏 Tracker 悬浮球"
   },
   "fomo_tracker_hide_confirmation_title": {
-    "message": "要在交易网站上隐藏 FOMO Tracker 吗？"
+    "message": "要在交易网站上隐藏 Tracker 吗？"
   },
   "fomo_tracker_hide_confirmation_body": {
-    "message": "可随时在 FOMO Tracker 页面重新开启。"
+    "message": "可随时在 Frontrun 网页版的扩展设置中重新开启。"
   },
   "fomo_tracker_hide_confirmation_cancel": {
     "message": "取消"
@@ -9290,16 +9299,16 @@
     "message": "播放"
   },
   "fomo_tracker_title": {
-    "message": "FOMO 追踪器"
+    "message": "追踪器"
   },
   "fomo_tracker_brand_name": {
-    "message": "FOMO"
+    "message": "Tracker"
   },
   "fomo_tracker_short_title": {
     "message": "TRACKER"
   },
   "fomo_tracker_live_activity": {
-    "message": "FOMO 追踪器实时动态"
+    "message": "Tracker 实时动态"
   },
   "fomo_tracker_live_label": {
     "message": "实时"
@@ -9311,7 +9320,7 @@
     "message": "离线"
   },
   "fomo_tracker_feed": {
-    "message": "FOMO 追踪器动态"
+    "message": "Tracker 动态"
   },
   "fomo_tracker_column_time": {
     "message": "时间"
@@ -9347,28 +9356,28 @@
     "message": "个人监控"
   },
   "fomo_tracker_open_full": {
-    "message": "打开完整 FOMO 追踪器"
+    "message": "在 Frontrun 网页版打开 Tracker"
   },
   "fomo_tracker_user_fallback": {
     "message": "FOMO 用户"
   },
   "fomo_tracker_open_move": {
-    "message": "打开 FOMO 追踪器。按住并拖动可调整位置。"
+    "message": "打开 Tracker。按住并拖动可调整位置。"
   },
   "fomo_tracker_move": {
-    "message": "移动 FOMO 追踪器"
+    "message": "移动 Tracker"
   },
   "fomo_tracker_collapse": {
-    "message": "收起 FOMO 追踪器"
+    "message": "收起 Tracker"
   },
   "fomo_tracker_resize": {
-    "message": "调整 FOMO 追踪器大小"
+    "message": "调整 Tracker 大小"
   },
   "fomo_tracker_quick_buy_toggle": {
     "message": "开启或关闭 FOMO 追踪器快捷买入"
   },
   "fomo_tracker_quick_buy_amount": {
-    "message": "FOMO 追踪器快捷买入 SOL 数量"
+    "message": "Tracker 快捷买入 SOL 数量"
   },
   "fomo_tracker_quick_buy_setup_title": {
     "message": "在列表中直接买入"
@@ -9521,7 +9530,7 @@
     "message": "切换到"
   },
   "positions_chain_switch": {
-    "message": "查看哪条链的持仓"
+    "message": "查看链"
   },
   "positions_load_failed": {
     "message": "无法加载持仓"
@@ -10228,6 +10237,12 @@
   "account_deletion_status_blocked": {
     "message": "待处理"
   },
+  "account_deletion_public_label_deferred": {
+    "message": "确认后核查"
+  },
+  "account_deletion_public_label_deferred_help": {
+    "message": "提交确认后，我们会核查你的付款记录。若有未结款项或核查未完成，我们会恢复你的账号。"
+  },
   "account_deletion_status_unknown": {
     "message": "无法确认"
   },
@@ -10245,6 +10260,12 @@
   },
   "account_deletion_category_api_credits": {
     "message": "API 自动充值"
+  },
+  "account_deletion_category_public_label": {
+    "message": "公开标签"
+  },
+  "account_deletion_reason_public_label_pending": {
+    "message": "请等公开标签审核或退款完成后再注销账号。"
   },
   "account_deletion_category_rewards": {
     "message": "待处理奖励提现"
@@ -10390,6 +10411,15 @@
   "account_deletion_consequence": {
     "message": "剩余的 Premium 时长和 API 额度不予退款。交易记录将保留用于对账，其余数据全部删除。"
   },
+  "account_deletion_recovery_check": {
+    "message": "检查注销状态"
+  },
+  "account_deletion_recovery_unavailable": {
+    "message": "如果你可以重新登录，说明账号可用。恢复自动化前，请重建注销期间已撤销的 API 密钥。"
+  },
+  "account_deletion_support_user_id": {
+    "message": "提供给客服的用户 ID"
+  },
   "account_deletion_contact_support": {
     "message": "请联系客服"
   },
@@ -10418,7 +10448,7 @@
     "message": "展开"
   },
   "trending_narratives_vol": {
-    "message": "交易额"
+    "message": "总交易额"
   },
   "trending_narratives_tokens": {
     "message": "代币"
@@ -10433,7 +10463,7 @@
     "message": "悬停时暂停刷新"
   },
   "trending_narratives_stats_hint": {
-    "message": "交易额：所有引用该帖子的代币的总交易额。开发者：发行这些代币的钱包数。"
+    "message": "总交易额涵盖所有引用该帖子的代币。开发者数为发行这些代币的钱包数。"
   },
   "trending_narratives_flag_short": {
     "message": "{percent}% 来自同一钱包"
@@ -10456,6 +10486,18 @@
   "trending_narratives_filters": {
     "message": "叙事筛选"
   },
+  "trending_narratives_sort_by": {
+    "message": "排序方式"
+  },
+  "trending_narratives_sort_total_volume": {
+    "message": "总交易额"
+  },
+  "trending_narratives_sort_token_volume": {
+    "message": "最高单币交易额"
+  },
+  "trending_narratives_sort_token_market_cap": {
+    "message": "最高单币市值"
+  },
   "trending_narratives_apply_filters": {
     "message": "应用筛选"
   },
@@ -10466,10 +10508,13 @@
     "message": "请填写整数美元金额，且最低值不得高于最高值。"
   },
   "trending_narratives_market_cap_scope": {
-    "message": "筛选覆盖最多 20 条叙事，每条最多 10 个候选代币。"
+    "message": "筛选和按单币指标排序覆盖最多 20 条叙事，每条最多 10 个候选代币。"
   },
   "trending_narratives_market_cap_empty": {
     "message": "榜单候选中，没有已知市值符合筛选条件的代币。"
+  },
+  "trending_narratives_volume_short": {
+    "message": "交易额"
   },
   "trending_narratives_token_volume": {
     "message": "代币成交量"
@@ -10477,8 +10522,11 @@
   "trending_narratives_token_filters_empty": {
     "message": "榜单中没有符合筛选条件的候选代币。"
   },
+  "trending_narratives_age_filters_empty": {
+    "message": "没有币龄已知且符合筛选条件的入榜代币。"
+  },
   "trending_narratives_chain_top_hint": {
-    "message": "TOP 是所选链上符合筛选条件的入榜代币中成交额最高的一枚。叙事排名和统计汇总所有链。"
+    "message": "TOP 是所选链上符合筛选条件的入榜代币中成交额最高的一枚。叙事总交易额汇总所有链。"
   },
   "trending_narratives_token_aria": {
     "message": "在交易终端打开 {chain} 上的 {token}"
