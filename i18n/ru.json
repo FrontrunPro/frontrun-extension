@@ -3351,6 +3351,9 @@
   "preparing_order": {
     "message": "Подготовка"
   },
+  "gmgn_trenches_sidebar": {
+    "message": "Боковая панель Trenches"
+  },
   "gmgn_cta_currency_unavailable": {
     "message": "Не удалось определить валюту GMGN"
   },
@@ -4428,6 +4431,9 @@
   "fee_saved_trading_panel_tooltip": {
     "message": "Вы сэкономили {amount} на комиссиях"
   },
+  "fee_saved_no_claimable_tooltip": {
+    "message": "Экономия на комиссиях за всё время. Открыть награды →"
+  },
   "fee_saved_claim_cta_tooltip": {
     "message": "Забрать кешбэк {amount} →",
     "placeholders": {
@@ -4436,6 +4442,18 @@
         "example": "$45.20"
       }
     }
+  },
+  "fee_saved_bsc_cashback_estimate_tooltip": {
+    "message": "Примерный кешбэк {amount}. К наградам →",
+    "placeholders": {
+      "amount": {
+        "content": "$1",
+        "example": "$45.20"
+      }
+    }
+  },
+  "fee_saved_unavailable_tooltip": {
+    "message": "Экономия на комиссиях пока недоступна. Открыть награды →"
   },
   "fee_saved_bnb_info_tooltip": {
     "message": "90% мгновенный кешбэк за каждую BNB сделку"

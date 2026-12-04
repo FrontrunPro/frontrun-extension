@@ -3297,6 +3297,9 @@
   "preparing_order": {
     "message": "准备订单"
   },
+  "gmgn_trenches_sidebar": {
+    "message": "战壕侧栏"
+  },
   "gmgn_cta_currency_unavailable": {
     "message": "暂时无法确认 GMGN 交易币种"
   },
@@ -3663,6 +3666,9 @@
   "fee_saved_trading_panel_tooltip": {
     "message": "您节省了{amount}手续费"
   },
+  "fee_saved_no_claimable_tooltip": {
+    "message": "累计节省手续费。查看奖励 →"
+  },
   "fee_saved_claim_cta_tooltip": {
     "message": "点击领取 {amount} 返现 →",
     "placeholders": {
@@ -3671,6 +3677,18 @@
         "example": "$45.20"
       }
     }
+  },
+  "fee_saved_bsc_cashback_estimate_tooltip": {
+    "message": "预计返现 {amount} · 查看奖励 →",
+    "placeholders": {
+      "amount": {
+        "content": "$1",
+        "example": "$45.20"
+      }
+    }
+  },
+  "fee_saved_unavailable_tooltip": {
+    "message": "累计节省手续费暂不可用。查看奖励 →"
   },
   "fee_saved_bnb_info_tooltip": {
     "message": "每笔 BNB 交易享 90% 即时返现"
