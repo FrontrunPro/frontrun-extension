@@ -1,0 +1,1 @@
+import{r as e}from"./messaging-BO9PWDvm.js";function t(t,n={},r=e){r({name:`trackAmplitudeEvent`,body:{eventName:t,eventProperties:{chain:`ROBINHOOD`,...n}}}).catch(()=>void 0)}export{t};
