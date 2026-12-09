@@ -10192,8 +10192,29 @@
   "website_domain_age_hover_title": {
     "message": "网站域名年龄"
   },
+  "website_domain_age_hover_header": {
+    "message": "域名年龄"
+  },
+  "website_domain_age_hover_count": {
+    "message": "{count} 个域名"
+  },
   "website_domain_age_hover_check": {
     "message": "查询域名年龄"
+  },
+  "website_domain_age_hover_check_short": {
+    "message": "查询"
+  },
+  "website_domain_age_hover_not_available": {
+    "message": "不可用"
+  },
+  "website_domain_age_inline_check_age": {
+    "message": "查询年龄"
+  },
+  "website_domain_age_inline_check_domains": {
+    "message": "查询 {count} 个域名"
+  },
+  "website_domain_age_inline_retry": {
+    "message": "重试"
   },
   "website_domain_age_hover_checking": {
     "message": "查询中…"

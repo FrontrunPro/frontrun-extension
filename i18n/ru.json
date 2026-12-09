@@ -10200,8 +10200,29 @@
   "website_domain_age_hover_title": {
     "message": "Возраст домена"
   },
+  "website_domain_age_hover_header": {
+    "message": "Возраст домена"
+  },
+  "website_domain_age_hover_count": {
+    "message": "Домены: {count}"
+  },
   "website_domain_age_hover_check": {
     "message": "Узнать возраст"
+  },
+  "website_domain_age_hover_check_short": {
+    "message": "Узнать"
+  },
+  "website_domain_age_hover_not_available": {
+    "message": "Недоступно"
+  },
+  "website_domain_age_inline_check_age": {
+    "message": "Узнать возраст"
+  },
+  "website_domain_age_inline_check_domains": {
+    "message": "Проверить домены: {count}"
+  },
+  "website_domain_age_inline_retry": {
+    "message": "Повторить"
   },
   "website_domain_age_hover_checking": {
     "message": "Проверяем…"
