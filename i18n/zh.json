@@ -8914,6 +8914,9 @@
   "social_binding_cancelled": {
     "message": "绑定已取消，请重试。"
   },
+  "social_binding_session_expired": {
+    "message": "登录会话已过期。请点「更换账号」，用同一邮箱重新获取验证码。"
+  },
   "social_binding_finalize_failed": {
     "message": "登录未能完成，请重新绑定。"
   },
