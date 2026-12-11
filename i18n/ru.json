@@ -167,6 +167,12 @@
   "trending_tokens_edit_filters": {
     "message": "Фильтры"
   },
+  "trending_tokens_chip_mc": {
+    "message": "MC"
+  },
+  "trending_tokens_chip_vol": {
+    "message": "Vol"
+  },
   "trending_tokens_clear_all": {
     "message": "Очистить"
   },
@@ -5927,6 +5933,9 @@
   "consolidate_token_accounts_button": {
     "message": "Объединить"
   },
+  "sell_non_ata_consolidation_required": {
+    "message": "Токен хранится в аккаунтах другого бота (напр. AK). Включите «Объединить токен-аккаунты» в настройках и продайте снова."
+  },
   "consolidate_no_non_ata": {
     "message": "Не-ATA аккаунты не найдены"
   },
@@ -10491,11 +10500,26 @@
   "trending_narratives_info_label": {
     "message": "О метриках"
   },
+  "trending_narratives_hint_vol": {
+    "message": "Объём торгов всех токенов со ссылкой на пост."
+  },
+  "trending_narratives_hint_devs": {
+    "message": "Кошельки, выпустившие эти токены."
+  },
+  "trending_narratives_hint_og": {
+    "message": "Первый токен, запущенный с этой ссылкой."
+  },
+  "trending_narratives_hint_top": {
+    "message": "Токен из рейтинга с наибольшим объёмом среди прошедших фильтр."
+  },
+  "trending_narratives_hint_top_chain": {
+    "message": "Токен выбранной сети с наибольшим объёмом среди прошедших фильтры."
+  },
+  "trending_narratives_hint_chain_note": {
+    "message": "Общий объём нарратива учитывает все сети."
+  },
   "trending_narratives_paused": {
     "message": "Пауза при наведении"
-  },
-  "trending_narratives_stats_hint": {
-    "message": "Общий объём учитывает торги всех токенов со ссылкой на пост. Девы — кошельки, выпустившие эти токены."
   },
   "trending_narratives_flag_short": {
     "message": "{percent}% у одного кошелька"
@@ -10508,12 +10532,6 @@
   },
   "trending_narratives_top": {
     "message": "ТОП"
-  },
-  "trending_narratives_og_hint": {
-    "message": "OG — первый токен, запущенный с этой ссылкой."
-  },
-  "trending_narratives_top_hint": {
-    "message": "ТОП — токен из рейтинга с наибольшим объёмом среди прошедших фильтр."
   },
   "trending_narratives_filters": {
     "message": "Фильтры нарративов"
@@ -10530,14 +10548,8 @@
   "trending_narratives_sort_token_market_cap": {
     "message": "Максимальная капитализация токена"
   },
-  "trending_narratives_apply_filters": {
-    "message": "Применить фильтры"
-  },
   "trending_narratives_clear_filters": {
     "message": "Сбросить фильтры"
-  },
-  "trending_narratives_filter_invalid": {
-    "message": "Введите целые суммы в долларах. Минимум не должен превышать максимум."
   },
   "trending_narratives_market_cap_scope": {
     "message": "Фильтры и сортировка по токенам охватывают до 20 нарративов и до 10 токенов в каждом."
@@ -10556,9 +10568,6 @@
   },
   "trending_narratives_age_filters_empty": {
     "message": "В рейтинге нет токенов с известным возрастом, подходящих под фильтры."
-  },
-  "trending_narratives_chain_top_hint": {
-    "message": "ТОП — токен выбранной сети с наибольшим объёмом торгов среди прошедших фильтры. Общий объём нарратива учитывает все сети."
   },
   "trending_narratives_token_aria": {
     "message": "Открыть {token} в сети {chain} в терминале"
@@ -10616,5 +10625,169 @@
   },
   "bsc_fourmeme_usdc_autotrade_unsupported": {
     "message": "На внутреннем рынке Four.meme в режиме USDC автоматические тейк-профит и стоп-лосс недоступны."
+  },
+  "thesis_post_title": {
+    "message": "Тезис"
+  },
+  "thesis_post_intro": {
+    "message": "Подключите pump.fun или FOMO для публикации тезиса."
+  },
+  "thesis_post_status_ready": {
+    "message": "Готово"
+  },
+  "thesis_post_status_hold_min": {
+    "message": "Нужно ≥ $1"
+  },
+  "thesis_post_status_mismatch": {
+    "message": "Другой кошелёк"
+  },
+  "thesis_post_status_disconnected": {
+    "message": "Не подключено"
+  },
+  "thesis_post_connect": {
+    "message": "Войти"
+  },
+  "thesis_post_reconnect": {
+    "message": "Войти"
+  },
+  "thesis_post_resolve": {
+    "message": "Решить"
+  },
+  "thesis_post_guide_open": {
+    "message": "Откройте {platform}",
+    "placeholders": {
+      "platform": {
+        "content": "$1",
+        "example": "pump.fun"
+      }
+    }
+  },
+  "thesis_post_guide_open_button": {
+    "message": "Открыть"
+  },
+  "thesis_post_guide_open_again": {
+    "message": "Ещё раз"
+  },
+  "thesis_post_guide_login": {
+    "message": "Войдите этим кошельком:"
+  },
+  "thesis_post_guide_return": {
+    "message": "После входа вернитесь сюда."
+  },
+  "thesis_post_detecting": {
+    "message": "Ждём вход…"
+  },
+  "thesis_post_mismatch_detail": {
+    "message": "В {platform} вход с {platformWallet}, а не с {tradingWallet}. Тезис принимается только от кошелька с монетой.",
+    "placeholders": {
+      "platform": {
+        "content": "$1",
+        "example": "pump.fun"
+      },
+      "platformWallet": {
+        "content": "$2",
+        "example": "7xKX…9fQd"
+      },
+      "tradingWallet": {
+        "content": "$3",
+        "example": "4mNp…2sLa"
+      }
+    }
+  },
+  "thesis_post_mismatch_login": {
+    "message": "Войти в {platform} торговым кошельком",
+    "placeholders": {
+      "platform": {
+        "content": "$1",
+        "example": "pump.fun"
+      }
+    }
+  },
+  "thesis_post_mismatch_import": {
+    "message": "Торговать кошельком платформы"
+  },
+  "thesis_post_import_steps_pump": {
+    "message": "Экспортируйте ключ кошелька pump.fun, импортируйте его в Frontrun и выберите его в панели."
+  },
+  "thesis_post_import_steps_fomo": {
+    "message": "В FOMO: Settings › Export wallet. Импортируйте ключ в Frontrun и выберите его в панели."
+  },
+  "thesis_post_mismatch_anyway": {
+    "message": "Всё равно"
+  },
+  "thesis_post_placeholder": {
+    "message": "Почему вы в этой монете?"
+  },
+  "thesis_post_submit_one": {
+    "message": "Отправить"
+  },
+  "thesis_post_submit_many": {
+    "message": "Отправить ({count})",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "thesis_post_posting": {
+    "message": "Шлём…"
+  },
+  "thesis_post_result_ok": {
+    "message": "Готово"
+  },
+  "thesis_post_view": {
+    "message": "См. ↗"
+  },
+  "thesis_post_result_already": {
+    "message": "Уже есть"
+  },
+  "thesis_post_edit": {
+    "message": "Изм. ↗"
+  },
+  "thesis_post_result_syncing": {
+    "message": "Ждём сделку"
+  },
+  "thesis_post_retry": {
+    "message": "Повтор"
+  },
+  "thesis_post_result_logged_out": {
+    "message": "Вы вышли"
+  },
+  "thesis_post_result_not_appropriate": {
+    "message": "Отклонено модерацией"
+  },
+  "thesis_post_result_rate_limited": {
+    "message": "Слишком часто, подождите"
+  },
+  "thesis_post_result_no_position": {
+    "message": "Нет позиции"
+  },
+  "thesis_post_result_no_response": {
+    "message": "Нет ответа"
+  },
+  "thesis_post_result_busy": {
+    "message": "Другая публикация отправляется"
+  },
+  "thesis_post_result_unconfirmed": {
+    "message": "Публикация не подтверждена. Проверьте её на платформе."
+  },
+  "thesis_post_result_failed": {
+    "message": "Не удалось"
+  },
+  "thesis_post_manual": {
+    "message": "Вручную ↗"
+  },
+  "thesis_post_manual_copied": {
+    "message": "Скопировано ↗"
+  },
+  "thesis_post_write_another": {
+    "message": "Ещё тезис"
+  },
+  "thesis_post_history_title": {
+    "message": "Ваш тезис"
+  },
+  "thesis_post_error_generic": {
+    "message": "Ошибка. Повторите."
   }
 }

@@ -165,6 +165,12 @@
   "trending_tokens_edit_filters": {
     "message": "编辑筛选"
   },
+  "trending_tokens_chip_mc": {
+    "message": "MC"
+  },
+  "trending_tokens_chip_vol": {
+    "message": "Vol"
+  },
   "trending_tokens_clear_all": {
     "message": "清空"
   },
@@ -5919,6 +5925,9 @@
   "consolidate_token_accounts_button": {
     "message": "合并"
   },
+  "sell_non_ata_consolidation_required": {
+    "message": "该代币存放在其他机器人（如 AK）创建的账户中，请在设置中开启「合并代币账户」后再卖出"
+  },
   "consolidate_no_non_ata": {
     "message": "未发现非ATA账户"
   },
@@ -10483,11 +10492,26 @@
   "trending_narratives_info_label": {
     "message": "指标说明"
   },
+  "trending_narratives_hint_vol": {
+    "message": "引用该帖子的所有代币的总交易额。"
+  },
+  "trending_narratives_hint_devs": {
+    "message": "发行这些代币的钱包数。"
+  },
+  "trending_narratives_hint_og": {
+    "message": "第一个使用该链接部署的代币。"
+  },
+  "trending_narratives_hint_top": {
+    "message": "符合筛选条件的榜单候选中成交额最高的代币。"
+  },
+  "trending_narratives_hint_top_chain": {
+    "message": "所选链上符合筛选条件的入榜代币中成交额最高的一枚。"
+  },
+  "trending_narratives_hint_chain_note": {
+    "message": "叙事总交易额汇总所有链。"
+  },
   "trending_narratives_paused": {
     "message": "悬停时暂停刷新"
-  },
-  "trending_narratives_stats_hint": {
-    "message": "总交易额涵盖所有引用该帖子的代币。开发者数为发行这些代币的钱包数。"
   },
   "trending_narratives_flag_short": {
     "message": "{percent}% 来自同一钱包"
@@ -10500,12 +10524,6 @@
   },
   "trending_narratives_top": {
     "message": "TOP"
-  },
-  "trending_narratives_og_hint": {
-    "message": "OG：第一个使用该链接部署的代币。"
-  },
-  "trending_narratives_top_hint": {
-    "message": "TOP 是符合筛选条件的榜单候选中成交额最高的代币。"
   },
   "trending_narratives_filters": {
     "message": "叙事筛选"
@@ -10522,14 +10540,8 @@
   "trending_narratives_sort_token_market_cap": {
     "message": "最高单币市值"
   },
-  "trending_narratives_apply_filters": {
-    "message": "应用筛选"
-  },
   "trending_narratives_clear_filters": {
     "message": "清除筛选"
-  },
-  "trending_narratives_filter_invalid": {
-    "message": "请填写整数美元金额，且最低值不得高于最高值。"
   },
   "trending_narratives_market_cap_scope": {
     "message": "筛选和按单币指标排序覆盖最多 20 条叙事，每条最多 10 个候选代币。"
@@ -10548,9 +10560,6 @@
   },
   "trending_narratives_age_filters_empty": {
     "message": "没有币龄已知且符合筛选条件的入榜代币。"
-  },
-  "trending_narratives_chain_top_hint": {
-    "message": "TOP 是所选链上符合筛选条件的入榜代币中成交额最高的一枚。叙事总交易额汇总所有链。"
   },
   "trending_narratives_token_aria": {
     "message": "在交易终端打开 {chain} 上的 {token}"
@@ -10608,5 +10617,169 @@
   },
   "bsc_fourmeme_usdc_autotrade_unsupported": {
     "message": "Four.meme 内盘 USDC 模式不支持自动止盈止损。"
+  },
+  "thesis_post_title": {
+    "message": "发 Thesis"
+  },
+  "thesis_post_intro": {
+    "message": "连接 pump.fun 或 FOMO 后即可把 thesis 发到平台上。"
+  },
+  "thesis_post_status_ready": {
+    "message": "可发"
+  },
+  "thesis_post_status_hold_min": {
+    "message": "需持有 ≥ $1"
+  },
+  "thesis_post_status_mismatch": {
+    "message": "钱包不同"
+  },
+  "thesis_post_status_disconnected": {
+    "message": "未连接"
+  },
+  "thesis_post_connect": {
+    "message": "连接"
+  },
+  "thesis_post_reconnect": {
+    "message": "重新连接"
+  },
+  "thesis_post_resolve": {
+    "message": "处理"
+  },
+  "thesis_post_guide_open": {
+    "message": "打开 {platform}",
+    "placeholders": {
+      "platform": {
+        "content": "$1",
+        "example": "pump.fun"
+      }
+    }
+  },
+  "thesis_post_guide_open_button": {
+    "message": "打开页面"
+  },
+  "thesis_post_guide_open_again": {
+    "message": "再次打开"
+  },
+  "thesis_post_guide_login": {
+    "message": "用这个钱包登录："
+  },
+  "thesis_post_guide_return": {
+    "message": "登录后回到这里。"
+  },
+  "thesis_post_detecting": {
+    "message": "识别中…"
+  },
+  "thesis_post_mismatch_detail": {
+    "message": "{platform} 登录的是 {platformWallet}，不是你的交易钱包 {tradingWallet}。平台只接受持币钱包发的 thesis。",
+    "placeholders": {
+      "platform": {
+        "content": "$1",
+        "example": "pump.fun"
+      },
+      "platformWallet": {
+        "content": "$2",
+        "example": "7xKX…9fQd"
+      },
+      "tradingWallet": {
+        "content": "$3",
+        "example": "4mNp…2sLa"
+      }
+    }
+  },
+  "thesis_post_mismatch_login": {
+    "message": "用交易钱包登录 {platform}",
+    "placeholders": {
+      "platform": {
+        "content": "$1",
+        "example": "pump.fun"
+      }
+    }
+  },
+  "thesis_post_mismatch_import": {
+    "message": "改用平台钱包交易"
+  },
+  "thesis_post_import_steps_pump": {
+    "message": "导出你在 pump.fun 登录用的钱包私钥，在 Frontrun 钱包里导入，再把面板切到这个钱包。"
+  },
+  "thesis_post_import_steps_fomo": {
+    "message": "在 FOMO 的 Settings › Export wallet 导出私钥，在 Frontrun 钱包里导入，再把面板切到这个钱包。"
+  },
+  "thesis_post_mismatch_anyway": {
+    "message": "仍然发送"
+  },
+  "thesis_post_placeholder": {
+    "message": "你为什么买这个币？"
+  },
+  "thesis_post_submit_one": {
+    "message": "发布"
+  },
+  "thesis_post_submit_many": {
+    "message": "发到 {count} 个平台",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "thesis_post_posting": {
+    "message": "发送中…"
+  },
+  "thesis_post_result_ok": {
+    "message": "已发布"
+  },
+  "thesis_post_view": {
+    "message": "查看 ↗"
+  },
+  "thesis_post_result_already": {
+    "message": "已发过"
+  },
+  "thesis_post_edit": {
+    "message": "去修改 ↗"
+  },
+  "thesis_post_result_syncing": {
+    "message": "买入还在同步"
+  },
+  "thesis_post_retry": {
+    "message": "重试"
+  },
+  "thesis_post_result_logged_out": {
+    "message": "已退出登录"
+  },
+  "thesis_post_result_not_appropriate": {
+    "message": "内容未通过审核"
+  },
+  "thesis_post_result_rate_limited": {
+    "message": "发得太频繁，稍后再试"
+  },
+  "thesis_post_result_no_position": {
+    "message": "没有持仓"
+  },
+  "thesis_post_result_no_response": {
+    "message": "平台没响应"
+  },
+  "thesis_post_result_busy": {
+    "message": "另一条正文正在发布"
+  },
+  "thesis_post_result_unconfirmed": {
+    "message": "发布结果未确认，请先到平台查看"
+  },
+  "thesis_post_result_failed": {
+    "message": "发布失败"
+  },
+  "thesis_post_manual": {
+    "message": "手动去发 ↗"
+  },
+  "thesis_post_manual_copied": {
+    "message": "已复制，去粘贴 ↗"
+  },
+  "thesis_post_write_another": {
+    "message": "再写一条"
+  },
+  "thesis_post_history_title": {
+    "message": "你发过的 Thesis"
+  },
+  "thesis_post_error_generic": {
+    "message": "发送失败，请重试。"
   }
 }
