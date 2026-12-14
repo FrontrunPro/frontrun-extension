@@ -3371,6 +3371,9 @@
   "gmgn_trenches_sidebar": {
     "message": "Боковая панель Trenches"
   },
+  "gmgn_quick_buy_settings_changed": {
+    "message": "Настройки быстрой покупки изменились. Нажмите ещё раз."
+  },
   "gmgn_cta_currency_unavailable": {
     "message": "Не удалось определить валюту GMGN"
   },

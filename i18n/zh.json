@@ -3315,6 +3315,9 @@
   "gmgn_trenches_sidebar": {
     "message": "战壕侧栏"
   },
+  "gmgn_quick_buy_settings_changed": {
+    "message": "快买设置已变更，请重新点击。"
+  },
   "gmgn_cta_currency_unavailable": {
     "message": "暂时无法确认 GMGN 交易币种"
   },
