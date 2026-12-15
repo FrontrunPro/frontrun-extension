@@ -677,6 +677,15 @@
   "hide_powered_by_on_twitter_desc": {
     "message": "Убрать водяной знак «Powered by Frontrun» в X и торговых терминалах"
   },
+  "trenches_quickbuy_hide_body": {
+    "message": "QuickBuy будет отключён на всех поддерживаемых страницах Trenches и Pulse. Остальные торговые функции останутся доступны. Включить QuickBuy снова можно в настройках."
+  },
+  "trenches_quickbuy_hide_confirm": {
+    "message": "Отключить QuickBuy"
+  },
+  "trenches_quickbuy_hide_upgrade": {
+    "message": "С Premium можно отключить QuickBuy на всех поддерживаемых страницах Trenches и Pulse."
+  },
   "disable_quickbuy_on_trenches": {
     "message": "Отключить QuickBuy на Trenches"
   },

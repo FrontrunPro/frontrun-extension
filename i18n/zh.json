@@ -651,6 +651,15 @@
   "hide_powered_by_on_twitter_desc": {
     "message": "在 X 和交易终端上移除 \"Powered by Frontrun\" 水印"
   },
+  "trenches_quickbuy_hide_body": {
+    "message": "所有支持的 Trenches 和 Pulse 页面都会停用 QuickBuy，其他交易功能不受影响。可在设置中重新开启。"
+  },
+  "trenches_quickbuy_hide_confirm": {
+    "message": "禁用 QuickBuy"
+  },
+  "trenches_quickbuy_hide_upgrade": {
+    "message": "升级至 Premium，即可在所有支持的 Trenches 和 Pulse 页面禁用 QuickBuy。"
+  },
   "disable_quickbuy_on_trenches": {
     "message": "在 Trenches 页面禁用 QuickBuy"
   },
