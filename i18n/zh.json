@@ -8062,6 +8062,9 @@
   "token_migrating_to_dex": {
     "message": "代币正在迁移中，请稍后重试"
   },
+  "bsc_approval_confirming": {
+    "message": "授权确认中，请稍后重试"
+  },
   "chain_mode_default": {
     "message": "SOL/BNB"
   },
