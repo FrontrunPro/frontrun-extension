@@ -3864,6 +3864,24 @@
   "show_wallets": {
     "message": "显示钱包"
   },
+  "position_current_bought": {
+    "message": "当前买入"
+  },
+  "position_current_sold": {
+    "message": "当前卖出"
+  },
+  "position_current_pnl": {
+    "message": "当前盈亏"
+  },
+  "position_total_bought": {
+    "message": "总买入"
+  },
+  "position_total_sold": {
+    "message": "总卖出"
+  },
+  "position_total_pnl": {
+    "message": "总盈亏"
+  },
   "bought": {
     "message": "买入"
   },
@@ -5866,7 +5884,7 @@
     "message": "重置盈亏"
   },
   "reset_pnl_desc": {
-    "message": "平仓后盈亏归零，仅显示当前持仓盈亏"
+    "message": "开启后，持仓时显示本轮买卖、盈亏、均价和买入市值。清仓后显示累计买卖和盈亏，清空均价和买入市值。关闭后始终按历史累计计算。Robinhood 回本卖出在开启时按本轮计算，关闭时按历史累计计算。"
   },
   "pnl_include_fees": {
     "message": "盈亏扣除手续费"
@@ -9959,7 +9977,7 @@
     "message": "买卖均价参考线"
   },
   "average_price_lines_setting_desc": {
-    "message": "在 Axiom 和 GMGN 图表上显示历史累计买卖均价，清仓后仍保留。"
+    "message": "在 Axiom 和 GMGN 图表上显示买卖均价。开启「重置盈亏」后，仅统计当前持仓。"
   },
   "position_average_buy": {
     "message": "平均买入价"
