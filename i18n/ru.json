@@ -1,4 +1,64 @@
 {
+  "flap_dividends": {
+    "message": "Дивиденды Flap"
+  },
+  "flap_recent": {
+    "message": "Дивиденды кошелька"
+  },
+  "flap_previous": {
+    "message": "Назад"
+  },
+  "flap_next": {
+    "message": "Далее"
+  },
+  "flap_page": {
+    "message": "Страница"
+  },
+  "flap_page_empty": {
+    "message": "На этой странице нет доступных дивидендов."
+  },
+  "flap_token": {
+    "message": "Контракт токена Flap"
+  },
+  "flap_fee": {
+    "message": "Макс. комиссия"
+  },
+  "flap_changed": {
+    "message": "Сумма изменилась. Проверьте её."
+  },
+  "flap_empty": {
+    "message": "Нет доступных дивидендов Flap."
+  },
+  "flap_failed": {
+    "message": "Ошибка. Перед повтором проверьте историю операций."
+  },
+  "flap_confirmed": {
+    "message": "Дивиденды получены"
+  },
+  "flap_unverified": {
+    "message": "Выплата не подтверждена. Проверьте транзакцию."
+  },
+  "flap_check": {
+    "message": "Проверить дивиденды"
+  },
+  "flap_partial": {
+    "message": "Некоторые токены не удалось проверить (включая неподдерживаемые активы вознаграждения), поэтому список может быть неполным."
+  },
+  "flap_scan_failed": {
+    "message": "Ошибка проверки. Обновите или введите адрес токена."
+  },
+  "flap_gas_failed": {
+    "message": "Не удалось оценить комиссию. Измените выбор."
+  },
+  "flap_unpriced": {
+    "message": "Награды без цены не входят в сумму USD."
+  },
+  "flap_net": {
+    "message": "После комиссии"
+  },
+  "flap_warning": {
+    "message": "Комиссия выше стоимости наград."
+  },
   "cta_pair_info_loading": {
     "message": "Загрузка данных для сделки…"
   },

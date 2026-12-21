@@ -1,4 +1,64 @@
 {
+  "flap_dividends": {
+    "message": "Flap 持币分红"
+  },
+  "flap_recent": {
+    "message": "钱包分红"
+  },
+  "flap_previous": {
+    "message": "上一页"
+  },
+  "flap_next": {
+    "message": "下一页"
+  },
+  "flap_page": {
+    "message": "当前页"
+  },
+  "flap_page_empty": {
+    "message": "本页没有可领取的分红。"
+  },
+  "flap_token": {
+    "message": "Flap 代币合约地址"
+  },
+  "flap_fee": {
+    "message": "Gas 费上限"
+  },
+  "flap_changed": {
+    "message": "分红已更新，请确认后再领取。"
+  },
+  "flap_empty": {
+    "message": "未查到可领取的 Flap 分红。"
+  },
+  "flap_failed": {
+    "message": "请求失败，请核对钱包交易记录后再重试。"
+  },
+  "flap_confirmed": {
+    "message": "分红已到账"
+  },
+  "flap_unverified": {
+    "message": "暂未确认到账，请先查看链上交易再重试。"
+  },
+  "flap_check": {
+    "message": "查询分红"
+  },
+  "flap_partial": {
+    "message": "部分代币暂时无法核实（含暂不支持的奖励资产），列表可能不完整。"
+  },
+  "flap_scan_failed": {
+    "message": "查询失败，请刷新或粘贴代币地址。"
+  },
+  "flap_gas_failed": {
+    "message": "Gas 估算失败，请刷新或调整勾选。"
+  },
+  "flap_unpriced": {
+    "message": "美元合计不含暂无报价的奖励。"
+  },
+  "flap_net": {
+    "message": "预计净收益"
+  },
+  "flap_warning": {
+    "message": "预计 Gas 费超过分红价值。"
+  },
   "cta_pair_info_loading": {
     "message": "交易信息加载中…"
   },
