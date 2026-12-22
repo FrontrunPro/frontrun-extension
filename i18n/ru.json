@@ -1959,7 +1959,7 @@
     "message": "Нажмите ссылку поста X на странице токена — он мгновенно откроется в предзагруженной вкладке."
   },
   "x_post_warm_links_supported_platforms": {
-    "message": "Работает на Axiom, GMGN, Padre, DexScreener, Debot, Trojan, Photon, XXYY, BasedBot и fomo"
+    "message": "Работает на Axiom, GMGN, Padre, DexScreener, Debot, Trojan, Photon, BasedBot и fomo"
   },
   "x_post_warm_links_guide": {
     "message": "Узнать больше"
@@ -9378,6 +9378,9 @@
   "limit_orders_current_token": {
     "message": "Только этот токен"
   },
+  "limit_orders_token_wallet": {
+    "message": "Токен / Кошелек"
+  },
   "limit_orders_select_token": {
     "message": "Откройте страницу токена для просмотра его ордеров"
   },
@@ -9610,7 +9613,7 @@
     "message": "Статус"
   },
   "target_action": {
-    "message": "Цель / Действие"
+    "message": "Цель"
   },
   "order_status_filled_short": {
     "message": "исполн."

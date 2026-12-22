@@ -1915,7 +1915,7 @@
     "message": "在代币页点击任意 X 帖子链接，即可在预加载的标签页中瞬间打开。"
   },
   "x_post_warm_links_supported_platforms": {
-    "message": "支持 Axiom、GMGN、Padre、DexScreener、Debot、Trojan、Photon、XXYY、BasedBot、fomo"
+    "message": "支持 Axiom、GMGN、Padre、DexScreener、Debot、Trojan、Photon、BasedBot、fomo"
   },
   "x_post_warm_links_guide": {
     "message": "查看使用指南"
@@ -9370,6 +9370,9 @@
   "limit_orders_current_token": {
     "message": "仅当前代币"
   },
+  "limit_orders_token_wallet": {
+    "message": "代币 / 钱包"
+  },
   "limit_orders_select_token": {
     "message": "打开代币页面以查看该代币的订单"
   },
@@ -9602,7 +9605,7 @@
     "message": "状态"
   },
   "target_action": {
-    "message": "目标 / 操作"
+    "message": "目标"
   },
   "order_status_filled_short": {
     "message": "已成交"
