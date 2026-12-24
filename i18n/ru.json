@@ -1055,6 +1055,9 @@
   "no_active_tweets_found": {
     "message": "Активных твитов с CA не найдено"
   },
+  "mention_open_on_x": {
+    "message": "Открыть в X"
+  },
   "view_on_twitter": {
     "message": "В Twitter"
   },
@@ -2627,6 +2630,9 @@
   "send_all": {
     "message": "Отправить всё"
   },
+  "hide_small_transfer_assets": {
+    "message": "Скрыть мелкие активы"
+  },
   "search_assets": {
     "message": "Поиск активов"
   },
@@ -3482,6 +3488,9 @@
   "turnkey_clock_skew_error": {
     "message": "Дата и время на устройстве могут быть не синхронизированы. Включите автонастройку и повторите попытку."
   },
+  "launchlab_invalid_input": {
+    "message": "LaunchLab отклонил параметры транзакции (ошибка 6002). Сообщите об этой проблеме."
+  },
   "program_error_code": {
     "message": "Ошибка транзакции (код {errorCode})"
   },
@@ -3852,13 +3861,13 @@
     "message": "Чаевые (BNB)"
   },
   "robinhood_gas_price_label_with_min": {
-    "message": "Gas (Gwei), мин. для отправки {min}"
+    "message": "Gas (Gwei), мин. допустимо {min}"
   },
   "robinhood_minimum_gas_fee_notice": {
-    "message": "При отправке будет использовано не менее {min} Gwei; сохранённое значение ограничено лимитом ввода."
+    "message": "Минимально допустимо {min} Gwei."
   },
   "robinhood_gas_below_recommended_warning": {
-    "message": "При отправке используется не менее {min} Gwei, даже если сохранённое значение ниже."
+    "message": "Ниже текущего минимально допустимого значения {min} Gwei."
   },
   "robinhood_gas_price_warning_exceeds": {
     "message": "Внимание: Gas Price превышает {threshold} Gwei"
@@ -3976,6 +3985,28 @@
   },
   "twitter_username_history_inline_tip": {
     "message": "Показывать прежние имена под именем профиля"
+  },
+  "twitter_wallet_search_mentions": {
+    "message": "Упоминания кошельков в поиске X"
+  },
+  "twitter_wallet_search_mentions_tip": {
+    "message": "Показывать карточку Frontrun при поиске кошелька Solana с упоминаниями."
+  },
+  "twitter_wallet_search_mentions_found": {
+    "message": "Frontrun нашёл публикации"
+  },
+  "twitter_wallet_search_mentions_one": {
+    "message": "Frontrun нашёл 1 публикацию"
+  },
+  "twitter_wallet_search_mentions_count": {
+    "message": "Публикации, найденные Frontrun: {count}"
+  },
+  "twitter_wallet_search_open": { "message": "Открыть" },
+  "twitter_wallet_search_paywall_body": {
+    "message": "Активные и удалённые упоминания кошелька доступны с Premium."
+  },
+  "twitter_wallet_search_view_mentions": {
+    "message": "Упоминания"
   },
   "twitter_hover_card_details": {
     "message": "Детали в карточке"
@@ -7102,33 +7133,6 @@
   },
   "show_chart_order_lines_desc": {
     "message": "Показывать линии лимитных ордеров и автоторговли на графике"
-  },
-  "edge_node": {
-    "message": "Ускорение Edge-узлом"
-  },
-  "edge_node_desc": {
-    "message": "При включении использует азиатский edge-узел, пока он быстрее — лучше всего для Азии и Океании."
-  },
-  "test_latency": {
-    "message": "Тест задержки"
-  },
-  "node_default": {
-    "message": "Глобальный"
-  },
-  "node_edge": {
-    "message": "Азия"
-  },
-  "edge_recommend_on": {
-    "message": "Рекомендуется включить"
-  },
-  "edge_recommend_off": {
-    "message": "Не рекомендуется"
-  },
-  "edge_auto_active": {
-    "message": "Авто: активно — маршрут через Азию"
-  },
-  "edge_auto_standby": {
-    "message": "Авто: ожидание — Азия не быстрее"
   },
   "anti_wick_limit_order_setting": {
     "message": "Антишпиль триггер"
