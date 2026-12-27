@@ -10729,8 +10729,92 @@
   "thesis_post_title": {
     "message": "Тезис"
   },
+  "thesis_post_entry": {
+    "message": "Пост"
+  },
+  "thesis_announcement": {
+    "message": "Публикуйте тезисы в pump и FOMO мгновенно"
+  },
   "thesis_post_intro": {
     "message": "Подключите pump.fun или FOMO для публикации тезиса."
+  },
+  "thesis_post_unavailable": {
+    "message": "Публикация тезиса сейчас недоступна для этого токена."
+  },
+  "thesis_post_setup": {
+    "message": "Настроить →"
+  },
+  "thesis_connect_inactive": {
+    "message": "Неактивен"
+  },
+  "thesis_connect_manage": {
+    "message": "Кошельки"
+  },
+  "thesis_connect_sol_only": {
+    "message": "Для публикации тезиса импортируйте кошелёк Solana."
+  },
+  "thesis_connect_title": {
+    "message": "Подключить pump.fun / FOMO"
+  },
+  "thesis_connect_lead": {
+    "message": "Ваш тезис — прямо вашим подписчикам."
+  },
+  "thesis_connect_sub": {
+    "message": "Войдите на pump.fun или FOMO, затем добавьте кошелёк здесь."
+  },
+  "thesis_connect_import_cta": {
+    "message": "Импорт кошелька"
+  },
+  "thesis_connect_imported_title": {
+    "message": "Кошелёк Solana"
+  },
+  "thesis_connect_imported_title_plural": {
+    "message": "Кошельки Solana"
+  },
+  "thesis_connect_ready_sub": {
+    "message": "Можно публиковать тезис."
+  },
+  "thesis_connect_finish_sub": {
+    "message": "Войдите на платформу и активируйте тот же кошелёк во Frontrun."
+  },
+  "thesis_connect_finish_sub_multi": {
+    "message": "Войдите на платформу и активируйте тот же кошелёк во Frontrun."
+  },
+  "thesis_connect_sign_in_cta": {
+    "message": "Войти"
+  },
+  "thesis_connect_switch_wallet_cta": {
+    "message": "Сменить"
+  },
+  "thesis_connect_status_connected": {
+    "message": "Подключено"
+  },
+  "thesis_connect_status_different": {
+    "message": "Другой кошелёк"
+  },
+  "thesis_connect_status_not_connected": {
+    "message": "Не подключено"
+  },
+  "thesis_connect_skip": {
+    "message": "Пропустить"
+  },
+  "thesis_connect_done": {
+    "message": "Готово"
+  },
+  "thesis_connect_then_sign_in": {
+    "message": "затем"
+  },
+  "thesis_connect_open_failed": {
+    "message": "Не удалось открыть страницу входа. Попробуйте ещё раз."
+  },
+  "thesis_connect_open_pump": {
+    "message": "pump.fun"
+  },
+  "thesis_connect_open_fomo": {
+    "message": "FOMO"
+  },
+  "thesis_account_label": {
+    "message": "pump.fun / FOMO"
   },
   "thesis_post_status_ready": {
     "message": "Готово"
@@ -10795,7 +10879,7 @@
     }
   },
   "thesis_post_mismatch_login": {
-    "message": "Войти в {platform} торговым кошельком",
+    "message": "Войти в {platform} кошельком, на котором лежит эта монета",
     "placeholders": {
       "platform": {
         "content": "$1",
@@ -10875,12 +10959,6 @@
   "thesis_post_result_failed": {
     "message": "Не удалось"
   },
-  "thesis_post_manual": {
-    "message": "Вручную ↗"
-  },
-  "thesis_post_manual_copied": {
-    "message": "Скопировано ↗"
-  },
   "thesis_post_write_another": {
     "message": "Ещё тезис"
   },
@@ -10889,5 +10967,8 @@
   },
   "thesis_post_error_generic": {
     "message": "Ошибка. Повторите."
+  },
+  "thesis_setup_open_failed": {
+    "message": "Панель не открылась. Повторите."
   }
 }

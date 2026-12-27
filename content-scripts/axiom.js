@@ -87,8 +87,12 @@ div:has(> .frontrunp-axiom-funding-column) a .flex-col > .flex-row:first-child {
   max-width: 100%;
 }
 
-/* The new button and amount rows also have a 2px vertical gap. */
-div:has(> .frontrunp-axiom-funding-column)
+/* The new button and amount rows also have a 2px vertical gap.
+ * AxiomLabel sets data-inserted-address on the Funding cell while our label is
+ * mounted, and on the absolutely positioned row for the wallet label.
+ * Do not use :has() here: combined with this descendant selector it doubled
+ * style recalculation for every node inserted on the token page. */
+div[data-inserted-address]:not([style*="position: absolute"])
   [class~="group/funder-seat"]
   > .flex-col {
   row-gap: 0;

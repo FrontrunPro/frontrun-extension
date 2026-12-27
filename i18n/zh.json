@@ -10721,8 +10721,92 @@
   "thesis_post_title": {
     "message": "发 Thesis"
   },
+  "thesis_post_entry": {
+    "message": "发布"
+  },
+  "thesis_announcement": {
+    "message": "一键发布你的 thesis 到 pump 和 FOMO"
+  },
   "thesis_post_intro": {
     "message": "连接 pump.fun 或 FOMO 后即可把 thesis 发到平台上。"
+  },
+  "thesis_post_unavailable": {
+    "message": "该代币暂时无法发布 thesis。"
+  },
+  "thesis_post_setup": {
+    "message": "去设置 →"
+  },
+  "thesis_connect_inactive": {
+    "message": "未激活"
+  },
+  "thesis_connect_manage": {
+    "message": "管理钱包"
+  },
+  "thesis_connect_sol_only": {
+    "message": "发布观点仅支持导入 Solana 钱包。"
+  },
+  "thesis_connect_title": {
+    "message": "连接 pump.fun / FOMO"
+  },
+  "thesis_connect_lead": {
+    "message": "你的观点，直达你的粉丝。"
+  },
+  "thesis_connect_sub": {
+    "message": "先在 pump.fun 或 FOMO 登录，然后把钱包导入这里。"
+  },
+  "thesis_connect_import_cta": {
+    "message": "导入钱包"
+  },
+  "thesis_connect_imported_title": {
+    "message": "Solana 钱包"
+  },
+  "thesis_connect_imported_title_plural": {
+    "message": "Solana 钱包"
+  },
+  "thesis_connect_ready_sub": {
+    "message": "可以发布你的交易观点了。"
+  },
+  "thesis_connect_finish_sub": {
+    "message": "请登录对应平台，并在 Frontrun 激活同一个钱包。"
+  },
+  "thesis_connect_finish_sub_multi": {
+    "message": "请登录对应平台，并在 Frontrun 激活同一个钱包。"
+  },
+  "thesis_connect_sign_in_cta": {
+    "message": "登录"
+  },
+  "thesis_connect_switch_wallet_cta": {
+    "message": "切换"
+  },
+  "thesis_connect_status_connected": {
+    "message": "已连接"
+  },
+  "thesis_connect_status_different": {
+    "message": "钱包不符"
+  },
+  "thesis_connect_status_not_connected": {
+    "message": "未连接"
+  },
+  "thesis_connect_skip": {
+    "message": "暂时跳过"
+  },
+  "thesis_connect_done": {
+    "message": "完成"
+  },
+  "thesis_connect_then_sign_in": {
+    "message": "然后"
+  },
+  "thesis_connect_open_failed": {
+    "message": "无法打开登录页面，请重试。"
+  },
+  "thesis_connect_open_pump": {
+    "message": "pump.fun"
+  },
+  "thesis_connect_open_fomo": {
+    "message": "FOMO"
+  },
+  "thesis_account_label": {
+    "message": "pump.fun / FOMO"
   },
   "thesis_post_status_ready": {
     "message": "可发"
@@ -10787,7 +10871,7 @@
     }
   },
   "thesis_post_mismatch_login": {
-    "message": "用交易钱包登录 {platform}",
+    "message": "用持有该币的钱包登录 {platform}",
     "placeholders": {
       "platform": {
         "content": "$1",
@@ -10867,12 +10951,6 @@
   "thesis_post_result_failed": {
     "message": "发布失败"
   },
-  "thesis_post_manual": {
-    "message": "手动去发 ↗"
-  },
-  "thesis_post_manual_copied": {
-    "message": "已复制，去粘贴 ↗"
-  },
   "thesis_post_write_another": {
     "message": "再写一条"
   },
@@ -10881,5 +10959,8 @@
   },
   "thesis_post_error_generic": {
     "message": "发送失败，请重试。"
+  },
+  "thesis_setup_open_failed": {
+    "message": "侧边栏未能打开，请重试。"
   }
 }
