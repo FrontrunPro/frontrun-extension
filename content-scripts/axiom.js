@@ -83,7 +83,11 @@ div:has(> .frontrunp-axiom-funding-column) {
   flex-direction: column;
 }
 
-div:has(> .frontrunp-axiom-funding-column) a .flex-col > .flex-row:first-child {
+/* An unrelated legacy link can make Chrome check :has() up to the app
+ * root and slow subsequent Pulse mutations. Narrow the ancestor search
+ * to AxiomLabel's marked cells without increasing specificity. */
+div:where([data-inserted-address]):has(> .frontrunp-axiom-funding-column)
+  a .flex-col > .flex-row:first-child {
   max-width: 100%;
 }
 
