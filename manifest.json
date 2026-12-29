@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Frontrun",
   "description": "Frontrun is your AI co-pilot, empowering crypto traders to stay ahead of the market",
-  "version": "0.0.496",
+  "version": "0.0.497",
   "icons": {
     "16": "icon-16.png",
     "32": "icon-32.png",
@@ -95,6 +95,9 @@
         "https://intel.arkm.com/*",
         "https://www.arkm.com/*"
       ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
+      ],
       "run_at": "document_start",
       "js": [
         "content-scripts/arkham-main.js"
@@ -107,6 +110,9 @@
         "https://intel.arkm.com/*",
         "https://www.arkm.com/*"
       ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
+      ],
       "js": [
         "vendor.js",
         "content-scripts/arkham.js"
@@ -116,6 +122,9 @@
       "matches": [
         "https://axiom.trade/*",
         "https://backup.axiom.trade/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "run_at": "document_start",
       "js": [
@@ -127,6 +136,9 @@
       "matches": [
         "https://axiom.trade/*",
         "https://backup.axiom.trade/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "js": [
         "vendor.js",
@@ -142,6 +154,9 @@
       "matches": [
         "https://basedbot.app/*"
       ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
+      ],
       "run_at": "document_start",
       "js": [
         "content-scripts/basedbot-main.js"
@@ -151,6 +166,9 @@
     {
       "matches": [
         "https://basedbot.app/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "js": [
         "vendor.js",
@@ -164,6 +182,9 @@
         "https://basescan.org/*"
       ],
       "all_frames": true,
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
+      ],
       "js": [
         "vendor.js",
         "content-scripts/basescan.js"
@@ -172,6 +193,9 @@
     {
       "matches": [
         "https://web3.binance.com/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "run_at": "document_start",
       "js": [
@@ -183,6 +207,9 @@
       "matches": [
         "https://web3.binance.com/*"
       ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
+      ],
       "js": [
         "vendor.js",
         "content-scripts/binancewallet.js"
@@ -193,6 +220,9 @@
         "https://bscscan.com/*"
       ],
       "all_frames": true,
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
+      ],
       "js": [
         "vendor.js",
         "content-scripts/bscscan.js"
@@ -201,6 +231,9 @@
     {
       "matches": [
         "https://debot.ai/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "run_at": "document_start",
       "js": [
@@ -211,6 +244,9 @@
     {
       "matches": [
         "https://debot.ai/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "js": [
         "vendor.js",
@@ -223,6 +259,9 @@
     {
       "matches": [
         "https://dexscreener.com/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "js": [
         "vendor.js",
@@ -238,6 +277,9 @@
         "https://*.frontrun.pro/*",
         "https://frontrun.pro/*"
       ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
+      ],
       "run_at": "document_start",
       "js": [
         "content-scripts/event-main.js"
@@ -249,6 +291,9 @@
         "https://*.frontrun.pro/*",
         "https://frontrun.pro/*"
       ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
+      ],
       "run_at": "document_start",
       "js": [
         "content-scripts/event.js"
@@ -258,6 +303,9 @@
       "matches": [
         "https://fomo.family/*",
         "https://www.fomo.family/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "run_at": "document_start",
       "js": [
@@ -269,6 +317,9 @@
       "matches": [
         "https://fomo.family/*",
         "https://www.fomo.family/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "js": [
         "vendor.js",
@@ -283,6 +334,9 @@
         "https://frontrun.pro/*",
         "https://www.frontrun.pro/*"
       ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
+      ],
       "run_at": "document_start",
       "js": [
         "content-scripts/frontrun-web.js",
@@ -293,6 +347,9 @@
       "matches": [
         "https://gmgn.ai/*"
       ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
+      ],
       "run_at": "document_start",
       "js": [
         "content-scripts/gmgn-main.js"
@@ -302,6 +359,9 @@
     {
       "matches": [
         "https://gmgn.ai/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "js": [
         "vendor.js",
@@ -318,6 +378,9 @@
       "matches": [
         "https://trade.padre.gg/*"
       ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
+      ],
       "run_at": "document_start",
       "js": [
         "content-scripts/padre-main.js"
@@ -327,6 +390,9 @@
     {
       "matches": [
         "https://trade.padre.gg/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "js": [
         "vendor.js",
@@ -340,6 +406,9 @@
     {
       "matches": [
         "https://photon-sol.tinyastro.io/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "run_at": "document_end",
       "js": [
@@ -379,6 +448,9 @@
         "https://www.fomo.family/*",
         "https://x-trader.ai/*"
       ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
+      ],
       "js": [
         "content-scripts/platform-visit.js"
       ]
@@ -386,6 +458,9 @@
     {
       "matches": [
         "https://pump.fun/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "run_at": "document_start",
       "js": [
@@ -396,6 +471,9 @@
     {
       "matches": [
         "https://pump.fun/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "js": [
         "vendor.js",
@@ -409,6 +487,9 @@
         "https://robin.etherscan.io/*"
       ],
       "all_frames": true,
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
+      ],
       "js": [
         "vendor.js",
         "content-scripts/rhscan.js"
@@ -417,6 +498,9 @@
     {
       "matches": [
         "https://solscan.io/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "run_at": "document_start",
       "js": [
@@ -428,6 +512,9 @@
       "matches": [
         "https://solscan.io/*"
       ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
+      ],
       "js": [
         "vendor.js",
         "content-scripts/solscan.js"
@@ -436,6 +523,9 @@
     {
       "matches": [
         "https://trojan.com/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "run_at": "document_start",
       "js": [
@@ -447,6 +537,9 @@
       "matches": [
         "https://trojan.com/*"
       ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
+      ],
       "js": [
         "vendor.js",
         "content-scripts/trojan.js"
@@ -455,6 +548,9 @@
     {
       "matches": [
         "https://x.com/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "run_at": "document_start",
       "js": [
@@ -465,6 +561,9 @@
     {
       "matches": [
         "https://x.com/*"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "js": [
         "vendor.js",
@@ -478,6 +577,9 @@
     {
       "matches": [
         "<all_urls>"
+      ],
+      "exclude_matches": [
+        "*://*.axiom.trade/*"
       ],
       "run_at": "document_start",
       "js": [
