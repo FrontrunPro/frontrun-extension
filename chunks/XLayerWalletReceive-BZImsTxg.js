@@ -1,0 +1,1 @@
+import{Tn as e}from"./bsc-constants-Dt2Re6IT.js";import{t}from"./jsx-runtime-Ctr4cQKf.js";import{t as n}from"./AddressDeposit-l7yFJzqP.js";var r=t();function i({address:t,onClose:i}){let a=e();return(0,r.jsx)(n,{neutralEvm:!0,addressItem:{address:t,chain:`XLAYER`},hint:a(`xlayer_deposit_hint`),onClose:i})}export{i as XLayerWalletReceive};

@@ -1,4 +1,34 @@
 {
+  "revoke_title": {
+    "message": "取消 Turnkey 授权"
+  },
+  "revoke_confirm": {
+    "message": "确认取消授权"
+  },
+  "revoke_auto": {
+    "message": "下次使用限价单或自动策略时会自动授权。"
+  },
+  "revoke_autotrade": {
+    "message": "请先在 SOL 交易面板关闭自动策略。"
+  },
+  "revoke_dismiss": {
+    "message": "知道了"
+  },
+  "revoke_orders": {
+    "message": "请先取消限价单或等待执行完成。"
+  },
+  "revoke_failed": {
+    "message": "无法确认授权已取消，请刷新后重试。"
+  },
+  "revoke_scope": {
+    "message": "取消 Turnkey 授权后，仍可手动交易。"
+  },
+  "revoke_check_failed": {
+    "message": "钱包或限价单检查失败，未提交取消请求。"
+  },
+  "revoke_success": {
+    "message": "已取消此钱包当前的 Turnkey 授权。"
+  },
   "flap_dividends": {
     "message": "Flap 持币分红"
   },
@@ -1578,6 +1608,9 @@
   "assets": {
     "message": "资产"
   },
+  "wallet_unpriced_excluded": {
+    "message": "未计入暂无报价的代币"
+  },
   "total_assets": {
     "message": "总资产"
   },
@@ -2424,8 +2457,8 @@
   "delete_wallet": {
     "message": "删除钱包"
   },
-  "delete_evm_wallet_confirm_message": {
-    "message": "同时删除 BNB Chain 和 Robinhood 钱包吗？"
+  "delete_evm_wallet_all_chains_confirm": {
+    "message": "确定在所有 EVM 链上删除该钱包？"
   },
   "deleting": {
     "message": "删除中..."
@@ -2687,6 +2720,9 @@
   },
   "view_on_bscscan": {
     "message": "在 BscScan 上查看"
+  },
+  "view_on_oklink": {
+    "message": "在 OKLink 上查看"
   },
   "view_on_rh_scan": {
     "message": "在 RobinScan 上查看"
@@ -3893,6 +3929,15 @@
   },
   "robinhood_tip_label": {
     "message": "小费 (ETH)"
+  },
+  "xlayer_deposit_hint": {
+    "message": "请通过 X Layer 网络充值 OKB 后再交易；其他网络上的 OKB 不会显示在这里。"
+  },
+  "xlayer_tip_label": {
+    "message": "小费 (OKB)"
+  },
+  "xlayer_settings_load_failed": {
+    "message": "无法加载 X Layer 设置"
   },
   "robinhood_estimated_fee_description": {
     "message": "预计交易 Gas 费用：{fee}"
@@ -10736,8 +10781,35 @@
   "thesis_post_setup": {
     "message": "去设置 →"
   },
+  "thesis_guide_title": {
+    "message": "如何连接钱包"
+  },
+  "thesis_guide_inactive": {
+    "message": "点「管理钱包」，勾选对应的 Solana 地址即可启用。后续 SOL 交易也可能使用这个钱包"
+  },
+  "thesis_guide_archived": {
+    "message": "点「管理钱包」，从归档中恢复这个钱包，再到「全部」里勾选它。勾选后，后续 SOL 交易也可能用到这个钱包"
+  },
+  "thesis_guide_login": {
+    "message": "请先登录该平台，然后回到这里核对 Solana 地址。"
+  },
+  "thesis_guide_check": {
+    "message": "核对上方显示的 Solana 地址与平台钱包地址。若不一致，请先切换账号。"
+  },
+  "thesis_guide_pump": {
+    "message": "如果钱包由 pump.fun 创建，请在其设置中找到私钥导出选项。若使用外接钱包，请使用该钱包自身支持的导出功能。"
+  },
+  "thesis_guide_fomo": {
+    "message": "在 FOMO 网页打开账户菜单 → Manage account → Export keys，按提示选择 Solana 钱包。"
+  },
+  "thesis_guide_import": {
+    "message": "点下方「导入」。在 Frontrun 导入页确认 Solana 地址无误，再完成导入。返回这里查看是否显示「已连接」。"
+  },
+  "thesis_guide_safety": {
+    "message": "切勿分享私钥或助记词。仅在 Frontrun 导入页输入私钥。"
+  },
   "thesis_connect_inactive": {
-    "message": "未激活"
+    "message": "未启用"
   },
   "thesis_connect_manage": {
     "message": "管理钱包"
@@ -10752,10 +10824,10 @@
     "message": "你的观点，直达你的粉丝。"
   },
   "thesis_connect_sub": {
-    "message": "先在 pump.fun 或 FOMO 登录，然后把钱包导入这里。"
+    "message": "先登录 pump.fun 或 FOMO，再将同一个钱包导入 Frontrun。"
   },
   "thesis_connect_import_cta": {
-    "message": "导入钱包"
+    "message": "导入"
   },
   "thesis_connect_imported_title": {
     "message": "Solana 钱包"
@@ -10767,10 +10839,10 @@
     "message": "可以发布你的交易观点了。"
   },
   "thesis_connect_finish_sub": {
-    "message": "请登录对应平台，并在 Frontrun 激活同一个钱包。"
+    "message": "请根据下方的钱包状态操作。"
   },
-  "thesis_connect_finish_sub_multi": {
-    "message": "请登录对应平台，并在 Frontrun 激活同一个钱包。"
+  "thesis_connect_missing_sub": {
+    "message": "如果下方的平台钱包还没添加到 Frontrun，请点「导入」。"
   },
   "thesis_connect_sign_in_cta": {
     "message": "登录"
@@ -10959,6 +11031,9 @@
   },
   "thesis_post_error_generic": {
     "message": "发送失败，请重试。"
+  },
+  "unwrapped_2026": {
+    "message": "Unwrapped 2026"
   },
   "thesis_setup_open_failed": {
     "message": "侧边栏未能打开，请重试。"

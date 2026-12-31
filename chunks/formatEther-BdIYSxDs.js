@@ -1,0 +1,1 @@
+import{t as e}from"./unit-BK8Tfg52.js";function t(e,t){let n=e.toString(),r=n.startsWith(`-`);r&&(n=n.slice(1)),n=n.padStart(t,`0`);let[i,a]=[n.slice(0,n.length-t),n.slice(n.length-t)];return a=a.replace(/(0+)$/,``),`${r?`-`:``}${i||`0`}${a?`.${a}`:``}`}function n(n,r=`wei`){return t(n,e[r])}export{t as n,n as t};

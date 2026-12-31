@@ -1,0 +1,1 @@
+import{o as e,t}from"./react-Cof_6QoQ.js";import{Mi as n,Ni as r}from"./sidepanel-CNeV4oMT.js";var i=e(t());function a(e){let t=r(),a=n();return(0,i.useCallback)(()=>{a.key==="default"?t(e,{replace:!0}):t(-1)},[e,a.key,t])}export{a as t};

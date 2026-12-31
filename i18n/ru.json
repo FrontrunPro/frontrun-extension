@@ -1,4 +1,34 @@
 {
+  "revoke_title": {
+    "message": "Отозвать разрешение Turnkey"
+  },
+  "revoke_confirm": {
+    "message": "Подтвердить отзыв"
+  },
+  "revoke_auto": {
+    "message": "При следующем использовании лимитных ордеров или режима «Авто» разрешение восстановится автоматически."
+  },
+  "revoke_autotrade": {
+    "message": "Сначала отключите режим «Авто» на торговой панели SOL."
+  },
+  "revoke_dismiss": {
+    "message": "Понятно"
+  },
+  "revoke_orders": {
+    "message": "Сначала отмените лимитные ордера или дождитесь их исполнения."
+  },
+  "revoke_failed": {
+    "message": "Не удалось подтвердить отзыв. Обновите и повторите попытку."
+  },
+  "revoke_scope": {
+    "message": "После отзыва разрешения Turnkey можно торговать вручную."
+  },
+  "revoke_check_failed": {
+    "message": "Не удалось проверить кошелёк или лимитные ордера. Запрос на отзыв не отправлен."
+  },
+  "revoke_success": {
+    "message": "Текущее разрешение Turnkey для этого кошелька отозвано."
+  },
   "flap_dividends": {
     "message": "Дивиденды Flap"
   },
@@ -1622,6 +1652,9 @@
   "assets": {
     "message": "Активы"
   },
+  "wallet_unpriced_excluded": {
+    "message": "Токены без цены не учтены"
+  },
   "total_assets": {
     "message": "Активы"
   },
@@ -2444,8 +2477,8 @@
   "delete_wallet": {
     "message": "Удалить"
   },
-  "delete_evm_wallet_confirm_message": {
-    "message": "Удалить кошельки BNB и Robinhood?"
+  "delete_evm_wallet_all_chains_confirm": {
+    "message": "Удалить этот кошелёк во всех сетях EVM?"
   },
   "deleting": {
     "message": "Удаление..."
@@ -2704,6 +2737,9 @@
   },
   "view_on_bscscan": {
     "message": "На BscScan"
+  },
+  "view_on_oklink": {
+    "message": "Открыть в OKLink"
   },
   "view_on_rh_scan": {
     "message": "Открыть в RobinScan"
@@ -3874,6 +3910,15 @@
   },
   "robinhood_tip_label": {
     "message": "Чаевые (ETH)"
+  },
+  "xlayer_deposit_hint": {
+    "message": "Чтобы начать торговлю, пополните кошелёк OKB в сети X Layer. OKB из других сетей здесь не отобразится."
+  },
+  "xlayer_tip_label": {
+    "message": "Чаевые (OKB)"
+  },
+  "xlayer_settings_load_failed": {
+    "message": "Не удалось загрузить настройки X Layer"
   },
   "robinhood_estimated_fee_description": {
     "message": "Ориентировочная стоимость газа транзакции: {fee}"
@@ -10744,6 +10789,33 @@
   "thesis_post_setup": {
     "message": "Настроить →"
   },
+  "thesis_guide_title": {
+    "message": "Как подключить кошелёк"
+  },
+  "thesis_guide_inactive": {
+    "message": "Откройте «Кошельки» и отметьте нужный адрес Solana, чтобы включить кошелёк. Он может использоваться и в следующих сделках SOL"
+  },
+  "thesis_guide_archived": {
+    "message": "Откройте «Кошельки», восстановите кошелёк из архива, затем отметьте его в списке «Все». После этого он может использоваться и в следующих сделках SOL"
+  },
+  "thesis_guide_login": {
+    "message": "Сначала войдите на платформу. Вернитесь сюда и сверьте адрес Solana."
+  },
+  "thesis_guide_check": {
+    "message": "Сверьте адрес Solana выше с кошельком на платформе. Если адреса разные, сначала смените аккаунт."
+  },
+  "thesis_guide_pump": {
+    "message": "Для кошелька pump.fun найдите экспорт приватного ключа в настройках pump.fun. Для внешнего кошелька используйте его собственный экспорт, если он доступен."
+  },
+  "thesis_guide_fomo": {
+    "message": "На сайте FOMO откройте меню аккаунта → Manage account → Export keys. Следуйте подсказкам для кошелька Solana."
+  },
+  "thesis_guide_import": {
+    "message": "Нажмите «Импорт» ниже. Перед подтверждением проверьте адрес Solana в Frontrun. Вернитесь сюда и проверьте статус подключения."
+  },
+  "thesis_guide_safety": {
+    "message": "Никому не передавайте приватный ключ или фразу восстановления. Вводите ключ только на экране импорта Frontrun."
+  },
   "thesis_connect_inactive": {
     "message": "Неактивен"
   },
@@ -10760,10 +10832,10 @@
     "message": "Ваш тезис — прямо вашим подписчикам."
   },
   "thesis_connect_sub": {
-    "message": "Войдите на pump.fun или FOMO, затем добавьте кошелёк здесь."
+    "message": "Войдите на pump.fun или FOMO и импортируйте тот же кошелёк во Frontrun."
   },
   "thesis_connect_import_cta": {
-    "message": "Импорт кошелька"
+    "message": "Импорт"
   },
   "thesis_connect_imported_title": {
     "message": "Кошелёк Solana"
@@ -10775,10 +10847,10 @@
     "message": "Можно публиковать тезис."
   },
   "thesis_connect_finish_sub": {
-    "message": "Войдите на платформу и активируйте тот же кошелёк во Frontrun."
+    "message": "Проверьте статус кошелька ниже и следуйте подсказкам."
   },
-  "thesis_connect_finish_sub_multi": {
-    "message": "Войдите на платформу и активируйте тот же кошелёк во Frontrun."
+  "thesis_connect_missing_sub": {
+    "message": "Нажмите «Импорт» только для кошелька платформы, которого ещё нет во Frontrun."
   },
   "thesis_connect_sign_in_cta": {
     "message": "Войти"
@@ -10967,6 +11039,9 @@
   },
   "thesis_post_error_generic": {
     "message": "Ошибка. Повторите."
+  },
+  "unwrapped_2026": {
+    "message": "Unwrapped 2026"
   },
   "thesis_setup_open_failed": {
     "message": "Панель не открылась. Повторите."
